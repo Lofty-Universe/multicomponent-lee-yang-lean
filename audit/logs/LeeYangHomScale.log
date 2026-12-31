@@ -1,0 +1,2 @@
+'LeeYangHomScale.source_monomial_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangHomScale.source_hom_scale' depends on axioms: [propext, Classical.choice, Quot.sound]

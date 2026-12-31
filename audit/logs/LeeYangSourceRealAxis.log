@@ -1,0 +1,8 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSourceRealAxis.lean:19:28: warning: Variable name `hm` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'LeeYangSourceRealAxis.source_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSourceRealAxis.source_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSourceRealAxis.source_sphere' depends on axioms: [propext, Classical.choice, Quot.sound]

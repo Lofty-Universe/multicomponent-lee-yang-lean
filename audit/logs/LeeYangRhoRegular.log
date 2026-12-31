@@ -1,0 +1,3 @@
+'LeeYangRhoRegular.source_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangRhoRegular.source_rho_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangRhoRegular.source_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]

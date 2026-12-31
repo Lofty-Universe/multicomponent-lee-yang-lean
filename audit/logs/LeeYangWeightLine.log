@@ -1,0 +1,2 @@
+'LeeYangWeightLine.source_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangWeightLine.source_line_entire' depends on axioms: [propext, Classical.choice, Quot.sound]

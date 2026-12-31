@@ -1,0 +1,2 @@
+'LeeYangDirectionLimit.source_top_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangDirectionLimit.source_root_cont' depends on axioms: [propext, Classical.choice, Quot.sound]

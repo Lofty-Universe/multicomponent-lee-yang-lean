@@ -1,0 +1,7 @@
+'LeeYangSharpPole.source_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSharpPole.source_max_cos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSharpPole.source_attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSharpPole.source_Hbound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSharpPole.source_mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSharpPole.source_Vmirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSharpPole.source_Hmirror' depends on axioms: [propext, Classical.choice, Quot.sound]

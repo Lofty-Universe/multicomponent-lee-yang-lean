@@ -1,0 +1,21 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangPowerMajorant.lean:9:0: warning: automatically included section variable(s) unused in theorem `LeeYangPowerMajorant.source_radius_pos`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangPowerMajorant.lean:10:0: warning: automatically included section variable(s) unused in theorem `LeeYangPowerMajorant.source_coord_le`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangPowerMajorant.lean:46:10: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangPowerMajorant.lean:53:46: warning: Variable name `hC` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'LeeYangPowerMajorant.source_power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangPowerMajorant.source_radius_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangPowerMajorant.source_growth_radius' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangHadamardProduct.lean:75:84: warning: `Differentiable.fun_finset_prod` has been deprecated: Use `Differentiable.fun_finsetProd` instead
+'LeeYangHadamardProduct.source_factor_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangHadamardProduct.source_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangHadamardProduct.source_entire' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangHadamardProduct.source_diff_summable' depends on axioms: [propext, Classical.choice, Quot.sound]

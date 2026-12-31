@@ -1,0 +1,1 @@
+'LeeYangWeightDown.source_down_from_class' depends on axioms: [propext, Classical.choice, Quot.sound]

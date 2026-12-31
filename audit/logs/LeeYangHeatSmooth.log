@@ -1,0 +1,16 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangHeatSmooth.lean:12:0: warning: automatically included section variable(s) unused in theorem `LeeYangHeatSmooth.source_eval_smooth`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangHeatSmooth.lean:23:0: warning: automatically included section variable(s) unused in theorem `LeeYangHeatSmooth.source_point_smooth`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'LeeYangHeatSmooth.source_equation_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangHeatSmooth.source_equation_partial' depends on axioms: [propext, Classical.choice, Quot.sound]

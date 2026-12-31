@@ -1,0 +1,1 @@
+'LeeYangShellAlternating.source_product_sign' depends on axioms: [propext, Classical.choice, Quot.sound]

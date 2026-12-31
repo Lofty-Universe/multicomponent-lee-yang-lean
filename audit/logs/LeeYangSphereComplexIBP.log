@@ -1,0 +1,32 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSphereComplexIBP.lean:18:62: warning: This simp argument is unused:
+  id_eq
+
+Hint: Omit it from the simp argument list.
+  simp [̵i̵d̵_̵e̵q̵,̵N̵a̵t̵.̵c̵a̵s̵t̵_̵a̵d̵d̵,̵N̵a̵t̵.̵c̵a̵s̵t̵_̵o̵n̵e̵,̵N̵a̵t̵.̵a̵d̵d̵_̵s̵u̵b̵_̵c̵a̵n̵c̵e̵l̵,̵p̵o̵w̵_̵s̵u̵c̵c̵]̵[̲N̲a̲t̲.̲c̲a̲s̲t̲_̲a̲d̲d̲,̲ ̲N̲a̲t̲.̲c̲a̲s̲t̲_̲o̲n̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲N̲a̲t̲.̲a̲d̲d̲_̲s̲u̲b̲_̲c̲a̲n̲c̲e̲l̲,̲ ̲p̲o̲w̲_̲s̲u̲c̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSphereComplexIBP.lean:18:94: warning: This simp argument is unused:
+  Nat.add_sub_cancel
+
+Hint: Omit it from the simp argument list.
+  simp [̵i̵d̵_̵e̵q̵,̵N̵a̵t̵.̵c̵a̵s̵t̵_̵a̵d̵d̵,̵N̵a̵t̵.̵c̵a̵s̵t̵_̵o̵n̵e̵,̵N̵a̵t̵.̵a̵d̵d̵_̵s̵u̵b̵_̵c̵a̵n̵c̵e̵l̵,̵p̵o̵w̵_̵s̵u̵c̵c̵]̵[̲i̲d̲_̲e̲q̲,̲ ̲N̲a̲t̲.̲c̲a̲s̲t̲_̲a̲d̲d̲,̲ ̲N̲a̲t̲.̲c̲a̲s̲t̲_̲o̲n̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲p̲o̲w̲_̲s̲u̲c̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSphereComplexIBP.lean:15:51: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSphereComplexIBP.lean:18:28: warning: 'funext y' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSphereComplexIBP.lean:18:37: warning: 'rfl' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSphereComplexIBP.lean:15:51: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSphereComplexIBP.lean:18:37: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'LeeYangSphereComplexIBP.source_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

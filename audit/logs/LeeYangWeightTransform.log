@@ -1,0 +1,3 @@
+'LeeYangWeightTransform.source_full_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangWeightTransform.source_full_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangWeightTransform.source_axis_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'LeeYangSpinTop.source_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSpinTop.source_top' depends on axioms: [propext, Classical.choice, Quot.sound]

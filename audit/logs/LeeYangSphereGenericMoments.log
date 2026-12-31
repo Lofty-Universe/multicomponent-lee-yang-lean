@@ -1,0 +1,44 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSphereGenericMoments.lean:28:37: warning: `EuclideanSpace.norm_single` has been deprecated: Use `PiLp.norm_single` instead
+
+Note: The updated constant has a different type:
+  ∀ (p : ENNReal) {ι : Type u_2} (β : ι → Type u_4) [hp : Fact (1 ≤ p)] [inst : Fintype ι]
+    [inst_1 : (i : ι) → SeminormedAddCommGroup (β i)] [inst_2 : DecidableEq ι] (i : ι) (b : β i),
+    ‖PiLp.single p i b‖ = ‖b‖
+instead of
+  ∀ {ι : Type u_1} {𝕜 : Type u_3} [inst : RCLike 𝕜] [inst_1 : DecidableEq ι] [inst_2 : Fintype ι] (i : ι) (a : 𝕜),
+    ‖EuclideanSpace.single i a‖ = ‖a‖
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.norm_single` to `PiLp.norm_single x`).
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSphereGenericMoments.lean:28:37: warning: This simp argument is unused:
+  EuclideanSpace.norm_single
+
+Hint: Omit it from the simp argument list.
+  simp [̵v̵,̵E̵u̵c̵l̵i̵d̵e̵a̵n̵S̵p̵a̵c̵e̵.̵n̵o̵r̵m̵_̵s̵i̵n̵g̵l̵e̵,̵R̵e̵a̵l̵.̵n̵o̵r̵m̵_̵e̵q̵_̵a̵b̵s̵,̵a̵b̵s̵_̵o̵f̵_̵n̵o̵n̵n̵e̵g̵[̲v̲,̲ ̲R̲e̲a̲l̲.̲n̲o̲r̲m̲_̲e̲q̲_̲a̲b̲s̲,̲ ̲a̲b̲s̲_̲o̲f̲_̲n̲o̲n̲n̲e̲g̲ (norm_nonneg _̵)̵,̵s̵i̵z̵e̵,̵z̵]̵_̲)̲,̲ ̲s̲i̲z̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲z̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSphereGenericMoments.lean:28:64: warning: This simp argument is unused:
+  Real.norm_eq_abs
+
+Hint: Omit it from the simp argument list.
+  simp [̵v̵,̵E̵u̵c̵l̵i̵d̵e̵a̵n̵S̵p̵a̵c̵e̵.̵n̵o̵r̵m̵_̵s̵i̵n̵g̵l̵e̵,̵R̵e̵a̵l̵.̵n̵o̵r̵m̵_̵e̵q̵_̵a̵b̵s̵,̵a̵b̵s̵_̵o̵f̵_̵n̵o̵n̵n̵e̵g̵[̲v̲,̲ ̲E̲u̲c̲l̲i̲d̲e̲a̲n̲S̲p̲a̲c̲e̲.̲n̲o̲r̲m̲_̲s̲i̲n̲g̲l̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲a̲b̲s̲_̲o̲f̲_̲n̲o̲n̲n̲e̲g̲ (norm_nonneg _̵)̵,̵s̵i̵z̵e̵,̵z̵]̵_̲)̲,̲ ̲s̲i̲z̲e̲,̲ ̲z̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSphereGenericMoments.lean:28:81: warning: This simp argument is unused:
+  abs_of_nonneg (norm_nonneg _)
+
+Hint: Omit it from the simp argument list.
+  simp [̵v̵,̵E̵u̵c̵l̵i̵d̵e̵a̵n̵S̵p̵a̵c̵e̵.̵n̵o̵r̵m̵_̵s̵i̵n̵g̵l̵e̵,̵R̵e̵a̵l̵.̵n̵o̵r̵m̵_̵e̵q̵_̵a̵b̵s̵,̵a̵b̵s̵_̵o̵f̵_̵n̵o̵n̵n̵e̵g̵ ̵(̵n̵o̵r̵m̵_̵n̵o̵n̵n̵e̵g̵ ̵_̵)̵,̵s̵i̵z̵e̵,̵z̵]̵[̲v̲,̲ ̲E̲u̲c̲l̲i̲d̲e̲a̲n̲S̲p̲a̲c̲e̲.̲n̲o̲r̲m̲_̲s̲i̲n̲g̲l̲e̲,̲ ̲R̲e̲a̲l̲.̲n̲o̲r̲m̲_̲e̲q̲_̲a̲b̲s̲,̲ ̲s̲i̲z̲e̲,̲ ̲z̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSphereGenericMoments.lean:49:10: warning: This simp argument is unused:
+  hab
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵a̵b̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'LeeYangSphereGenericMoments.source_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSphereGenericMoments.source_moment_radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSphereGenericMoments.source_mix_actual' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,27 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangMainNew.lean:17:0: warning: automatically included section variable(s) unused in theorem `LeeYangMainNew.source_real_finite_iff`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangMainNew.lean:29:0: warning: automatically included section variable(s) unused in theorem `LeeYangMainNew.source_hdot_re`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangMainNew.lean:99:0: warning: automatically included section variable(s) unused in theorem `LeeYangMainNew.source_max_coupling`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'LeeYangMainNew.source_real_finite_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangMainNew.source_complex_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangMainNew.source_absolute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangMainNew.source_moment_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangMainNew.source_main_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangMainNew.source_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangMainNew.source_max_coupling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangMainNew.source_main_max' depends on axioms: [propext, Classical.choice, Quot.sound]

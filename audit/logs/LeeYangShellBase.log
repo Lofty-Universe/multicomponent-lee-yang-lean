@@ -1,0 +1,13 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellBase.lean:25:20: warning: This simp argument is unused:
+  LinearIsometryEquiv.trans_apply
+
+Hint: Omit it from the simp argument list.
+  s̵i̵m̵p̵ ̵[̵c̵o̵o̵r̵d̵s̵,̵e̵'̵,̵L̵i̵n̵e̵a̵r̵I̵s̵o̵m̵e̵t̵r̵y̵E̵q̵u̵i̵v̵.̵t̵r̵a̵n̵s̵_̵a̵p̵p̵l̵y̵]̵s̲i̲m̲p̲ ̲[̲c̲o̲o̲r̲d̲s̲,̲ ̲e̲'̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'LeeYangShellBase.source_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellBase.source_radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellBase.source_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellBase.source_free_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellBase.source_Y_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellBase.source_interacting_mass' depends on axioms: [propext, Classical.choice, Quot.sound]

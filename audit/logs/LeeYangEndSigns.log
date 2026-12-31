@@ -1,0 +1,3 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangEndSigns.lean:23:9: warning: `tendsto_finset_sum` has been deprecated: Use `tendsto_finsetSum` instead
+'LeeYangEndSigns.source_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangEndSigns.source_left' depends on axioms: [propext, Classical.choice, Quot.sound]

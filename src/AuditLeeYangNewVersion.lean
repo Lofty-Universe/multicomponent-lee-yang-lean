@@ -1,0 +1,55 @@
+import AuditLeeYangOriginal
+import LeeYangMainNew
+import LeeYangMainMoment
+import LeeYangMainStrict
+import LeeYangGeneralBridge
+import LeeYangBridgeMainJoin
+import LeeYangSphereNew
+import LeeYangRadialNew
+import LeeYangSharpABNew
+import LeeYangSharpCRefuted
+import LeeYangEndpointZero
+import LeeYangSharpMomentEndpoint
+import LeeYangSharpGaussianBelow
+import LeeYangSharpOneSite
+
+-- The 9 labeled results of the revised manuscript, including the correction
+-- of the false endpoint assertion in prop:sharp(c).
+#print axioms LeeYangMainNew.source_main_max
+#print axioms LeeYangMainStrict.source_strict_conditions
+#print axioms LeeYangMainStrict.source_strict_main
+#print axioms LeeYangMainNew.source_absolute
+#print axioms LeeYangGeneralBridge.source_joint
+#print axioms LeeYangBridgeMainJoin.source_main_absolute_identity
+#print axioms LeeYangGeneralBridge.source_bridge_general
+#print axioms LeeYangSphereNew.source_sphere_LY
+#print axioms LeeYangSphereNew.source_sphere_new
+#print axioms LeeYangRadialNew.source_radial_max
+#print axioms LeeYangRadialNew.source_radial_max_weight
+#print axioms LeeYangRadialNew.source_radial_all_weight
+#print axioms LeeYangSharpABNew.source_coupling_sharp_new
+#print axioms LeeYangSharpABNew.source_field_sharp_new
+#print axioms LeeYangSharpMomentEndpoint.source_endpoint_moment
+#print axioms LeeYangSharpMomentEndpoint.source_fails_endpoint_hypothesis
+#print axioms LeeYangEndpointZero.source_zero_finite
+#print axioms LeeYangEndpointClassBound.source_small_type
+#print axioms LeeYangEndpointGaussian.source_gauss_sq_iff
+#print axioms LeeYangEndpointMoment.source_alpha_strict
+#print axioms LeeYangEndpointMoment.source_improve
+#print axioms LeeYangEndpointRefutation.source_improve_weighted
+#print axioms LeeYangEndpointRefutation.source_uniform_improve
+#print axioms LeeYangEndpointRefutation.source_endpoint_main
+#print axioms LeeYangSharpCRefuted.source_no_endpoint_counterexample
+#print axioms LeeYangSharpGaussianBelow.source_axis_gaussian
+#print axioms LeeYangSharpGaussianBelow.source_below_moment
+#print axioms LeeYangSharpOneSite.source_below_threshold_counterexample
+#print axioms LeeYangShellOriginal.source_shell_exact
+#print axioms LeeYangAverageSource.source_avg
+#print axioms LeeYangRadialUnconditional.source_class
+#print axioms LeeYangRadialUnconditional.source_weights
+#print axioms LeeYangChangeDirection.source_change
+#print axioms LeeYangHeatOriginal.source_heat
+#print axioms LeeYangHadamardFinal.source_general
+#print axioms LeeYangHadamardFinal.source_order_one
+#print axioms LeeYangHadamardFinal.source_order_half
+#print axioms LeeYangSphereBesselActual.source_product

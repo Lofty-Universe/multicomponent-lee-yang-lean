@@ -1,0 +1,9 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellWeightedKernel.lean:55:9: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp [̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵,̵k̵e̵r̵n̵e̵l̵,̵n̵o̵r̵m̵_̵s̵m̵u̵l̵,̵R̵e̵a̵l̵.̵n̵o̵r̵m̵_̵e̵q̵_̵a̵b̵s̵,̵h̵N̵,̵r̵a̵d̵i̵a̵l̵W̵,̵s̵q̵_̵a̵b̵s̵]̵[̲k̲e̲r̲n̲e̲l̲,̲ ̲n̲o̲r̲m̲_̲s̲m̲u̲l̲,̲ ̲R̲e̲a̲l̲.̲n̲o̲r̲m̲_̲e̲q̲_̲a̲b̲s̲,̲ ̲h̲N̲,̲ ̲r̲a̲d̲i̲a̲l̲W̲,̲ ̲s̲q̲_̲a̲b̲s̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'LeeYangShellWeightedKernel.source_ambient_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellWeightedKernel.source_radial_weight' depends on axioms: [propext, Classical.choice, Quot.sound]

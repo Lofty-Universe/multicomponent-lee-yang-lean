@@ -1,0 +1,39 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangComplexLine.lean:12:0: warning: automatically included section variable(s) unused in theorem `LeeYangComplexLine.source_C`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangComplexLine.lean:13:0: warning: automatically included section variable(s) unused in theorem `LeeYangComplexLine.source_X`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangComplexLine.lean:14:0: warning: automatically included section variable(s) unused in theorem `LeeYangComplexLine.source_eval_C`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangComplexLine.lean:15:0: warning: automatically included section variable(s) unused in theorem `LeeYangComplexLine.source_eval_X`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangComplexLine.lean:35:0: warning: automatically included section variable(s) unused in theorem `LeeYangComplexLine.source_monomial_degree`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'LeeYangComplexLine.source_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangComplexLine.source_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangComplexLine.source_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangComplexLine.source_average' depends on axioms: [propext, Classical.choice, Quot.sound]

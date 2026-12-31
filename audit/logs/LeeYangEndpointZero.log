@@ -1,0 +1,2 @@
+'LeeYangEndpointZero.source_zero_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangEndpointZero.source_zero_finite' depends on axioms: [propext, Classical.choice, Quot.sound]

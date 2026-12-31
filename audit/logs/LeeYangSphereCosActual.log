@@ -1,0 +1,1 @@
+'LeeYangSphereCosActual.source_G_cos' depends on axioms: [propext, Classical.choice, Quot.sound]

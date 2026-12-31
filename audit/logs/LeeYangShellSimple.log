@@ -1,0 +1,11 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellSimple.lean:16:65: warning: 'funext z' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellSimple.lean:16:75: warning: 'rfl' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellSimple.lean:16:75: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'LeeYangShellSimple.source_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellSimple.source_sign' depends on axioms: [propext, Classical.choice, Quot.sound]

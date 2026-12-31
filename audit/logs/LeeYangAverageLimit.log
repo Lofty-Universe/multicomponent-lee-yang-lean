@@ -1,0 +1,1 @@
+'LeeYangAverageLimit.source_nonvanishing' depends on axioms: [propext, Classical.choice, Quot.sound]

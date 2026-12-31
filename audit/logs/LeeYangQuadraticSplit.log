@@ -1,0 +1,13 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangQuadraticSplit.lean:31:11: warning: `Polynomial.splits_C` has been deprecated: Use `Polynomial.Splits.C` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.splits_C` to `Splits.C x`).
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangQuadraticSplit.lean:31:39: warning: `Polynomial.splits_X_sub_C` has been deprecated: Use `Polynomial.Splits.X_sub_C` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.splits_X_sub_C` to `Splits.X_sub_C x`).
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangQuadraticSplit.lean:31:76: warning: `Polynomial.splits_X_sub_C` has been deprecated: Use `Polynomial.Splits.X_sub_C` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.splits_X_sub_C` to `Splits.X_sub_C x`).
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangQuadraticSplit.lean:18:55: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'LeeYangQuadraticSplit.source_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]

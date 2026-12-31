@@ -1,0 +1,3 @@
+'LeeYangShellFreeMeasure.source_free_proportional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellFreeMeasure.source_pw_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellFreeMeasure.source_normalize' depends on axioms: [propext, Classical.choice, Quot.sound]

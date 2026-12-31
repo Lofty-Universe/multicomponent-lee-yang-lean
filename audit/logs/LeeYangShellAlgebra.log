@@ -1,0 +1,19 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellAlgebra.lean:11:36: warning: Variable name `hB` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellAlgebra.lean:11:44: warning: Variable name `hk` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellAlgebra.lean:34:69: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellAlgebra.lean:34:69: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'LeeYangShellAlgebra.source_rescale_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellAlgebra.source_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellAlgebra.source_gap_quartic' depends on axioms: [propext, Classical.choice, Quot.sound]

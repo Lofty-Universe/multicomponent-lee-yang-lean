@@ -1,0 +1,52 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSpinConeGeometry.lean:13:0: warning: automatically included section variable(s) unused in theorem `LeeYangSpinConeGeometry.source_norm`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSpinConeGeometry.lean:21:7: warning: This simp argument is unused:
+  transVec
+
+Hint: Omit it from the simp argument list.
+  simp [t̵r̵a̵n̵s̵V̵e̵c̵,̵(Finset.mem_erase.mp ha).1, ̲Real.norm_eq_abs, ̲sq_abs]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSpinConeGeometry.lean:22:0: warning: automatically included section variable(s) unused in theorem `LeeYangSpinConeGeometry.source_add`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSpinConeGeometry.lean:26:0: warning: automatically included section variable(s) unused in theorem `LeeYangSpinConeGeometry.source_smul`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSpinConeGeometry.lean:39:36: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSpinConeGeometry.lean:33:0: warning: automatically included section variable(s) unused in theorem `LeeYangSpinConeGeometry.source_open`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSpinConeGeometry.lean:63:0: warning: automatically included section variable(s) unused in theorem `LeeYangSpinConeGeometry.source_axis`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSpinConeGeometry.lean:71:0: warning: automatically included section variable(s) unused in theorem `LeeYangSpinConeGeometry.source_closed_mem`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'LeeYangSpinConeGeometry.source_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSpinConeGeometry.source_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSpinConeGeometry.source_closed_mem' depends on axioms: [propext, Classical.choice, Quot.sound]

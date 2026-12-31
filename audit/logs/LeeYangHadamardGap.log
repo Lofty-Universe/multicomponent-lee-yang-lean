@@ -1,0 +1,1 @@
+'LeeYangHadamardGap.source_limit_class' depends on axioms: [propext, Classical.choice, Quot.sound]

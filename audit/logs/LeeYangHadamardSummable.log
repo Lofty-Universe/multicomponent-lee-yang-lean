@@ -1,0 +1,9 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangHadamardSummable.lean:33:77: warning: Variable name `hC` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'LeeYangHadamardSummable.source_zero_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangHadamardSummable.source_finite_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangHadamardSummable.source_generic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangHadamardSummable.source_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]

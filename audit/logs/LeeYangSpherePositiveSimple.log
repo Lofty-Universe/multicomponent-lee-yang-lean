@@ -1,0 +1,21 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSpherePositiveSimple.lean:25:78: warning: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [Complex.ofReal_im, ̲Complex.mul_re, ̲Complex.mul_im, ̲Complex.ofReal_re, ̲zero_m̵u̵l̵,̵z̵e̵r̵o̵_̵add,
+  ̲ ̲ ̲ ̲mul_zero, ̲add_zero, ̲sub_zero] at hIm hRe
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSpherePositiveSimple.lean:25:105: warning: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  simp only [̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵i̵m̵,̵C̵o̵m̵p̵l̵e̵x̵.̵m̵u̵l̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵m̵u̵l̵_̵i̵m̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵r̵e̵,̵z̵e̵r̵o̵_̵m̵u̵l̵,̵z̵e̵r̵o̵_̵a̵d̵d̵,̵m̵u̵l̵_̵z̵e̵r̵o̵,̵a̵d̵d̵_̵z̵e̵r̵o̵,̵s̵u̵b̵_̵z̵e̵r̵o̵]̵[̲C̲o̲m̲p̲l̲e̲x̲.̲o̲f̲R̲e̲a̲l̲_̲i̲m̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲m̲u̲l̲_̲r̲e̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲m̲u̲l̲_̲i̲m̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲f̲R̲e̲a̲l̲_̲r̲e̲,̲ ̲z̲e̲r̲o̲_̲m̲u̲l̲,̲
+  ̲ ̲ ̲ ̲z̲e̲r̲o̲_̲a̲d̲d̲,̲ ̲m̲u̲l̲_̲z̲e̲r̲o̲,̲ ̲s̲u̲b̲_̲z̲e̲r̲o̲]̲ at hIm hRe
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSpherePositiveSimple.lean:50:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'LeeYangSpherePositiveSimple.source_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSpherePositiveSimple.source_simple' depends on axioms: [propext, Classical.choice, Quot.sound]

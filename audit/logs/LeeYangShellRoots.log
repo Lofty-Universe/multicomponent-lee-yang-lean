@@ -1,0 +1,29 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellRoots.lean:13:171: warning: This simp argument is unused:
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  simp only [̵C̵o̵m̵p̵l̵e̵x̵.̵n̵o̵r̵m̵S̵q̵_̵a̵p̵p̵l̵y̵,̵C̵o̵m̵p̵l̵e̵x̵.̵s̵u̵b̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵s̵u̵b̵_̵i̵m̵,̵C̵o̵m̵p̵l̵e̵x̵.̵m̵u̵l̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵m̵u̵l̵_̵i̵m̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵i̵m̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵n̵e̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵n̵e̵_̵i̵m̵,̵z̵e̵r̵o̵_̵m̵u̵l̵,̵m̵u̵l̵_̵z̵e̵r̵o̵,̵s̵u̵b̵_̵z̵e̵r̵o̵,̵z̵e̵r̵o̵_̵a̵d̵d̵,̵a̵d̵d̵_̵z̵e̵r̵o̵]̵[̲C̲o̲m̲p̲l̲e̲x̲.̲n̲o̲r̲m̲S̲q̲_̲a̲p̲p̲l̲y̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲s̲u̲b̲_̲r̲e̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲s̲u̲b̲_̲i̲m̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲m̲u̲l̲_̲r̲e̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲m̲u̲l̲_̲i̲m̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲f̲R̲e̲a̲l̲_̲r̲e̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲f̲R̲e̲a̲l̲_̲i̲m̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲n̲e̲_̲r̲e̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲n̲e̲_̲i̲m̲,̲ ̲z̲e̲r̲o̲_̲m̲u̲l̲,̲ ̲s̲u̲b̲_̲z̲e̲r̲o̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲z̲e̲r̲o̲_̲a̲d̲d̲,̲ ̲a̲d̲d̲_̲z̲e̲r̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellRoots.lean:13:189: warning: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  simp only [Complex.normSq_apply, ̲Complex.sub_re, ̲Complex.sub_im, ̲Complex.mul_re, ̲Complex.mul_im,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲Complex.ofReal_re, ̲Complex.ofReal_im, ̲Complex.one_re, ̲Complex.one_im, ̲zero_mul, ̲mul_zero,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲sub_zero,z̵e̵r̵o̵_̵ ̲add,̵a̵d̵d̵_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellRoots.lean:28:171: warning: This simp argument is unused:
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  simp only [̵C̵o̵m̵p̵l̵e̵x̵.̵n̵o̵r̵m̵S̵q̵_̵a̵p̵p̵l̵y̵,̵C̵o̵m̵p̵l̵e̵x̵.̵a̵d̵d̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵a̵d̵d̵_̵i̵m̵,̵C̵o̵m̵p̵l̵e̵x̵.̵m̵u̵l̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵m̵u̵l̵_̵i̵m̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵i̵m̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵n̵e̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵n̵e̵_̵i̵m̵,̵z̵e̵r̵o̵_̵m̵u̵l̵,̵m̵u̵l̵_̵z̵e̵r̵o̵,̵s̵u̵b̵_̵z̵e̵r̵o̵,̵z̵e̵r̵o̵_̵a̵d̵d̵,̵a̵d̵d̵_̵z̵e̵r̵o̵]̵[̲C̲o̲m̲p̲l̲e̲x̲.̲n̲o̲r̲m̲S̲q̲_̲a̲p̲p̲l̲y̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲a̲d̲d̲_̲r̲e̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲a̲d̲d̲_̲i̲m̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲m̲u̲l̲_̲r̲e̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲m̲u̲l̲_̲i̲m̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲f̲R̲e̲a̲l̲_̲r̲e̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲f̲R̲e̲a̲l̲_̲i̲m̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲n̲e̲_̲r̲e̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲n̲e̲_̲i̲m̲,̲ ̲z̲e̲r̲o̲_̲m̲u̲l̲,̲ ̲s̲u̲b̲_̲z̲e̲r̲o̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲z̲e̲r̲o̲_̲a̲d̲d̲,̲ ̲a̲d̲d̲_̲z̲e̲r̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'LeeYangShellRoots.source_left_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellRoots.source_pair_large' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,16 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangHadamardExponential.lean:53:23: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangHadamardExponential.lean:53:23: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangHadamardExponential.lean:67:58: warning: This simp argument is unused:
+  deriv_const_mul
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵d̵e̵r̵i̵v̵_̵c̵o̵n̵s̵t̵_̵m̵u̵l̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'LeeYangHadamardExponential.source_deriv_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangHadamardExponential.source_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangHadamardExponential.source_constant' depends on axioms: [propext, Classical.choice, Quot.sound]

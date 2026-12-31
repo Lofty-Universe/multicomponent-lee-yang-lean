@@ -1,0 +1,1 @@
+'LeeYangSharpCRefuted.source_no_endpoint_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]

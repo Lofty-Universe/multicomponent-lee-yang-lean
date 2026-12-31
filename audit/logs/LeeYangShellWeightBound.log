@@ -1,0 +1,11 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellWeightBound.lean:62:39: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellWeightBound.lean:62:29: warning: 'funext x' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellWeightBound.lean:62:39: warning: 'rfl' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'LeeYangShellWeightBound.source_log_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellWeightBound.source_f' depends on axioms: [propext, Classical.choice, Quot.sound]

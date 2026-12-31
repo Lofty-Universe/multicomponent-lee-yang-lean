@@ -1,0 +1,2 @@
+'LeeYangHadamardReal.source_real_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangHadamardReal.source_slope_real' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'LeeYangCriticalSecond.source_critical_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangCriticalSecond.source_sum' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSpherePolarMoments.lean:41:25: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSpherePolarMoments.lean:82:30: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'LeeYangSpherePolarMoments.source_ang_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]

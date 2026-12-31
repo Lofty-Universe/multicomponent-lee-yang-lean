@@ -1,0 +1,1 @@
+'LeeYangCriticalInitial.source_initial' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'LeeYangSharpMomentEndpoint.source_endpoint_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSharpMomentEndpoint.source_fails_endpoint_hypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'LeeYangShellCoordinates.source_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellCoordinates.source_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellCoordinates.source_meas' depends on axioms: [propext, Classical.choice, Quot.sound]

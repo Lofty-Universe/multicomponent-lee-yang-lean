@@ -1,0 +1,1 @@
+'LeeYangCriticalScaleSign.source_signed_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]

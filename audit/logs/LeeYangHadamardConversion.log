@@ -1,0 +1,7 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangHadamardConversion.lean:20:54: warning: Variable name `hC` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'LeeYangHadamardConversion.source_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangHadamardConversion.source_convert' depends on axioms: [propext, Classical.choice, Quot.sound]

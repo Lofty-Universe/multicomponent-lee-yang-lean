@@ -1,0 +1,3 @@
+'LeeYangEntireApproxJoin.source_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangEntireApproxJoin.source_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangEntireApproxJoin.source_limit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

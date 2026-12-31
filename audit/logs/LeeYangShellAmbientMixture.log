@@ -1,0 +1,3 @@
+'LeeYangShellAmbientMixture.source_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellAmbientMixture.source_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellAmbientMixture.source_support' depends on axioms: [propext, Classical.choice, Quot.sound]

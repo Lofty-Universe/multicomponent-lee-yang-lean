@@ -1,0 +1,26 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSphereComplexODE.lean:51:49: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSphereComplexODE.lean:51:58: warning: 'simp' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSphereComplexODE.lean:51:49: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSphereComplexODE.lean:51:58: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSphereComplexODE.lean:77:45: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSphereComplexODE.lean:77:54: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'LeeYangSphereComplexODE.source_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSphereComplexODE.source_deriv2' depends on axioms: [propext, Classical.choice, Quot.sound]

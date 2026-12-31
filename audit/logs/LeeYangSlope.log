@@ -1,0 +1,2 @@
+'LeeYangSlope.source_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSlope.source_critical_sign' depends on axioms: [propext, Classical.choice, Quot.sound]

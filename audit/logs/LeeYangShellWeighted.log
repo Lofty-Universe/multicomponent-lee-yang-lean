@@ -1,0 +1,15 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellWeighted.lean:41:84: warning: This simp argument is unused:
+  V
+
+Hint: Omit it from the simp argument list.
+  simp [V̵,̵Pi.sub_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellWeighted.lean:41:86: warning: This simp argument is unused:
+  Pi.sub_apply
+
+Hint: Omit it from the simp argument list.
+  simp [V,̵P̵i̵.̵s̵u̵b̵_̵a̵p̵p̵l̵y̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'LeeYangShellWeighted.source_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]

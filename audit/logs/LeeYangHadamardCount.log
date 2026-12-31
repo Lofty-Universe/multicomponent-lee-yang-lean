@@ -1,0 +1,8 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangHadamardCount.lean:48:22: warning: Variable name `hK` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'LeeYangHadamardCount.source_mult' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangHadamardCount.source_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangHadamardCount.source_growth_count' depends on axioms: [propext, Classical.choice, Quot.sound]

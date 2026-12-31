@@ -1,0 +1,9 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangHadamardQuotient.lean:16:217: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangHadamardQuotient.lean:7:91: warning: Variable name `hf0` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'LeeYangHadamardQuotient.source_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]

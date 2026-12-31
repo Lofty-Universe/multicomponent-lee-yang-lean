@@ -1,0 +1,4 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSphereProjectionLaw.lean:23:21: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'LeeYangSphereProjectionLaw.source_unit' depends on axioms: [propext, Classical.choice, Quot.sound]

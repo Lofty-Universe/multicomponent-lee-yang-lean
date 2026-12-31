@@ -1,0 +1,8 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangRootGrowth.lean:39:51: warning: Variable name `hs` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'LeeYangRootGrowth.source_dot_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangRootGrowth.source_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangRootGrowth.source_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]

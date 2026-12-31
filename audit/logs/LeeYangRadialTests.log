@@ -1,0 +1,2 @@
+'LeeYangRadialTests.source_common_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangRadialTests.source_all_test' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,16 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellDensity.lean:22:53: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellDensity.lean:33:24: warning: Variable name `hL` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellDensity.lean:49:126: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellDensity.lean:80:118: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'LeeYangShellDensity.source_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellDensity.source_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

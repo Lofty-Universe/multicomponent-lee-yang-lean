@@ -1,0 +1,3 @@
+'LeeYangGaussianIBP.source_density_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangGaussianIBP.source_integrable_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangGaussianIBP.source_ibp' depends on axioms: [propext, Classical.choice, Quot.sound]

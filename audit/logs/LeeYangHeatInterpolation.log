@@ -1,0 +1,5 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangHeatInterpolation.lean:42:72: warning: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangHeatInterpolation.lean:52:26: warning: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+'LeeYangHeatInterpolation.source_sigma_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangHeatInterpolation.source_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangHeatInterpolation.source_positive' depends on axioms: [propext, Classical.choice, Quot.sound]

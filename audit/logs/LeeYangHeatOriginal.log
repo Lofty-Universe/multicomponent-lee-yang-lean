@@ -1,0 +1,2 @@
+'LeeYangHeatOriginal.source_posGate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangHeatOriginal.source_heat' depends on axioms: [propext, Classical.choice, Quot.sound]

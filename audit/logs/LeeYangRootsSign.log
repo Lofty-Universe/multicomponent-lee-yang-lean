@@ -1,0 +1,17 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangRootsSign.lean:8:51: warning: Variable name `h` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangRootsSign.lean:13:13: warning: `Polynomial.eval_finset_sum` has been deprecated: Use `Polynomial.eval_finsetSum` instead
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangRootsSign.lean:13:163: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [Polynomial.eval_finset_sum, ̲Polynomial.eval_mul, ̲Polynomial.derivative_add,
+  ̲ ̲ ̲ ̲ ̲Polynomial.derivative_X, ̲Polynomial.derivative_C, ̲add_zero, ̲Polynomial.eval_one,o̵n̵e̵_̵m̵u̵l̵,̵
+  ̲ ̲ ̲ ̲ ̲Polynomial.eval_prod, ̲Polynomial.eval_add, ̲Polynomial.eval_X, ̲Polynomial.eval_C, ̲zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'LeeYangRootsSign.source_log_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangRootsSign.source_positive_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]

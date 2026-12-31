@@ -1,0 +1,13 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangHadamardGeneralCore.lean:14:19: warning: Variable name `hgS` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangHadamardGeneralCore.lean:60:23: warning: This simp argument is unused:
+  hg'
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵g̵'̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'LeeYangHadamardGeneral.source_general_of_order' depends on axioms: [propext, Classical.choice, Quot.sound]

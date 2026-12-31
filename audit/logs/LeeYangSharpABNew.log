@@ -1,0 +1,3 @@
+'LeeYangSharpABNew.source_unit_conditions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSharpABNew.source_coupling_sharp_new' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSharpABNew.source_field_sharp_new' depends on axioms: [propext, Classical.choice, Quot.sound]

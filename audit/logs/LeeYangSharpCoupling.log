@@ -1,0 +1,4 @@
+'LeeYangSharpCoupling.source_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSharpCoupling.source_im' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSharpCoupling.source_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSharpCoupling.source_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'LeeYangShellActualAnalytic.source_G_entire' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellActualAnalytic.source_F_entire' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellActualAnalytic.source_Y_entire' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellActualAnalytic.source_Y_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellActualAnalytic.source_Y_mgf' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,37 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangGaussianSource.lean:15:0: warning: automatically included section variable(s) unused in theorem `LeeYangGaussianSource.source_coeff`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangGaussianSource.lean:27:36: warning: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  simp only [Fintype.sum_bool, ̲coeff, ̲Prod.f̵st̵,̵P̵r̵o̵d̵.̵s̵nd, ̲Bool.false_eq_true, ̲if_false, ̲if_true, ̲pow_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangGaussianSource.lean:27:45: warning: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  simp only [Fintype.sum_bool, ̲coeff, ̲Prod.fst,P̵r̵o̵d̵.̵s̵n̵d̵,̵ ̲Bool.false_eq_true, ̲if_false, ̲if_true, ̲pow_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangGaussianSource.lean:69:36: warning: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  simp only [Fintype.sum_bool, ̲coeff, ̲Prod.f̵st̵,̵P̵r̵o̵d̵.̵s̵nd, ̲Bool.false_eq_true, ̲if_false, ̲if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangGaussianSource.lean:69:45: warning: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  simp only [Fintype.sum_bool, ̲coeff, ̲Prod.fst,P̵r̵o̵d̵.̵s̵n̵d̵,̵ ̲Bool.false_eq_true, ̲if_false, ̲if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'LeeYangGaussianSource.source_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangGaussianSource.source_gauss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangGaussianSource.source_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]

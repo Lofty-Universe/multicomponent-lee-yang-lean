@@ -1,0 +1,2 @@
+'LeeYangSharpFieldOriginal.source_free_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSharpFieldOriginal.source_field_sharp_partition' depends on axioms: [propext, Classical.choice, Quot.sound]

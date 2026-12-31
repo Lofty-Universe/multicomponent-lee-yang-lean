@@ -1,0 +1,26 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSpinAllLines.lean:8:0: warning: automatically included section variable(s) unused in theorem `LeeYangSpinAllLines.source_factor_degree`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSpinAllLines.lean:36:39: warning: `Polynomial.splits_one` has been deprecated: Use `Polynomial.Splits.one` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.splits_one` to `Splits.one x`).
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSpinAllLines.lean:42:11: warning: `Polynomial.splits_C` has been deprecated: Use `Polynomial.Splits.C` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.splits_C` to `Splits.C x`).
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSpinAllLines.lean:42:40: warning: `Polynomial.splits_prod` has been deprecated: Use `Polynomial.Splits.prod` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.splits_prod` to `Splits.prod x`).
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSpinAllLines.lean:36:39: warning: This simp argument is unused:
+  Polynomial.splits_one
+
+Hint: Omit it from the simp argument list.
+  simp [̵g̵,̵L̵e̵e̵Y̵a̵n̵g̵S̵p̵i̵n̵P̵o̵l̵y̵.̵f̵a̵c̵t̵o̵r̵,̵h̵,̵P̵o̵l̵y̵n̵o̵m̵i̵a̵l̵.̵s̵p̵l̵i̵t̵s̵_̵o̵n̵e̵]̵[̲g̲,̲ ̲L̲e̲e̲Y̲a̲n̲g̲S̲p̲i̲n̲P̲o̲l̲y̲.̲f̲a̲c̲t̲o̲r̲,̲ ̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'LeeYangSpinAllLines.source_factor_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSpinAllLines.source_totalDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSpinAllLines.source_lines' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,11 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangGradient.lean:58:62: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵b̵,̵L̵e̵e̵Y̵a̵n̵g̵C̵r̵i̵t̵i̵c̵a̵l̵C̵o̵o̵r̵d̵i̵n̵a̵t̵e̵.̵m̵o̵v̵e̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵]̵[̲b̲,̲ ̲L̲e̲e̲Y̲a̲n̲g̲C̲r̲i̲t̲i̲c̲a̲l̲C̲o̲o̲r̲d̲i̲n̲a̲t̲e̲.̲m̲o̲v̲e̲,̲ ̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'LeeYangGradient.source_grad_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangGradient.source_grad_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangGradient.source_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangGradient.source_coord' depends on axioms: [propext, Classical.choice, Quot.sound]

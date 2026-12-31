@@ -1,0 +1,2 @@
+'LeeYangCriticalGrowth.source_model_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangCriticalGrowth.source_sigma_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

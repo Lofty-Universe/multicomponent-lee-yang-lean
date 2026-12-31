@@ -1,0 +1,2 @@
+'LeeYangHadamardInput.source_zero_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangHadamardInput.source_type_growth' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'LeeYangShellActualY.source_Y_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellActualY.source_Y_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellActualY.source_Y_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellActualY.source_Y_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]

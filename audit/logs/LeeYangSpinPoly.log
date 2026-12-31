@@ -1,0 +1,2 @@
+'LeeYangSpinPoly.source_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSpinPoly.source_shift' depends on axioms: [propext, Classical.choice, Quot.sound]

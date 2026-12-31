@@ -1,0 +1,8 @@
+'LeeYangRadialNew.source_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangRadialNew.source_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangRadialNew.source_radial_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangRadialNew.source_common_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangRadialNew.source_max_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangRadialNew.source_all_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangRadialNew.source_radial_max_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangRadialNew.source_radial_all_weight' depends on axioms: [propext, Classical.choice, Quot.sound]

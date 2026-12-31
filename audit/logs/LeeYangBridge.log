@@ -1,0 +1,10 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangBridge.lean:31:8: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangBridge.lean:33:8: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangBridge.lean:63:10: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangBridge.lean:65:10: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangBridge.lean:109:10: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangBridge.lean:111:10: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+'LeeYangBridge.source_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangBridge.source_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangBridge.source_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangBridge.source_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]

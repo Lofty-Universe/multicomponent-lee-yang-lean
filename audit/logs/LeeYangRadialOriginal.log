@@ -1,0 +1,7 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangRadialOriginal.lean:24:58: warning: Variable name `hα` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'LeeYangRadialOriginal.source_partition_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangRadialOriginal.source_radial_from_class' depends on axioms: [propext, Classical.choice, Quot.sound]

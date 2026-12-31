@@ -1,0 +1,3 @@
+'LeeYangShellInterlace.source_stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellInterlace.source_alternate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellInterlace.source_roots' depends on axioms: [propext, Classical.choice, Quot.sound]

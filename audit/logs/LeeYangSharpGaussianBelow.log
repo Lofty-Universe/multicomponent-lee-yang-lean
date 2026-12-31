@@ -1,0 +1,7 @@
+'LeeYangSharpGaussianBelow.source_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSharpGaussianBelow.source_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSharpGaussianBelow.source_radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSharpGaussianBelow.source_LY_absolute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSharpGaussianBelow.source_below_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSharpGaussianBelow.source_axis_gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSharpGaussianBelow.source_all_LY' depends on axioms: [propext, Classical.choice, Quot.sound]

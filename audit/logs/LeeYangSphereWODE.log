@@ -1,0 +1,22 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSphereWODE.lean:13:1: warning: 'all_goals
+  first
+  | rfl
+  | (unfold Wp; ring)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSphereWODE.lean:13:11: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSphereWODE.lean:11:48: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSphereWODE.lean:16:48: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSphereWODE.lean:18:44: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'LeeYangSphereWODE.source_Wp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSphereWODE.source_Wpp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSphereWODE.source_ode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSphereWODE.source_W_G' depends on axioms: [propext, Classical.choice, Quot.sound]

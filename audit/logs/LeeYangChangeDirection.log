@@ -1,0 +1,15 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangChangeDirection.lean:11:0: warning: automatically included section variable(s) unused in theorem `LeeYangChangeDirection.source_ray`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangChangeDirection.lean:25:0: warning: automatically included section variable(s) unused in theorem `LeeYangChangeDirection.source_normalize_degree`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'LeeYangChangeDirection.source_change' depends on axioms: [propext, Classical.choice, Quot.sound]

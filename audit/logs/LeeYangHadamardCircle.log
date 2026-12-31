@@ -1,0 +1,4 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangHadamardCircle.lean:71:58: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'LeeYangHadamardCircle.source_circle' depends on axioms: [propext, Classical.choice, Quot.sound]

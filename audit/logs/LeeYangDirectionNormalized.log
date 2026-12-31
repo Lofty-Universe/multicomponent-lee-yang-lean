@@ -1,0 +1,2 @@
+'LeeYangDirectionNormalized.source_top_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangDirectionNormalized.source_simple_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'LeeYangSphereFirstZero.source_nonconstant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSphereFirstZero.source_exists' depends on axioms: [propext, Classical.choice, Quot.sound]

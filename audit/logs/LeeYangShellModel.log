@@ -1,0 +1,36 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellModel.lean:16:27: warning: 'funext v' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellModel.lean:16:37: warning: 'rfl' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellModel.lean:16:37: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellModel.lean:22:27: warning: 'funext v' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellModel.lean:22:37: warning: 'rfl' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellModel.lean:22:37: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellModel.lean:31:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellModel.lean:32:44: warning: Variable name `hWx` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellModel.lean:60:10: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellModel.lean:60:10: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'LeeYangShellModel.source_hDeriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellModel.source_hpDeriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellModel.source_ode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellModel.source_energy_cont' depends on axioms: [propext, Classical.choice, Quot.sound]

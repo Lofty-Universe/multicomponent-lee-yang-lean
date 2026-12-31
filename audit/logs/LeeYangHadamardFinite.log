@@ -1,0 +1,3 @@
+'LeeYangHadamardFinite.source_gen_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangHadamardFinite.source_canon_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangHadamardFinite.source_finite_slope' depends on axioms: [propext, Classical.choice, Quot.sound]

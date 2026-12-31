@@ -1,0 +1,13 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSphereProductRoots.lean:38:36: warning: Variable name `hb` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSphereProductRoots.lean:79:51: warning: Variable name `hS` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'LeeYangSphereProductRoots.source_root_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSphereProductRoots.source_finite_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSphereProductRoots.source_active_inf' depends on axioms: [propext, Classical.choice, Quot.sound]

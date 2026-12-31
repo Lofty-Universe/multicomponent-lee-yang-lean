@@ -1,0 +1,10 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSharpCouplingOriginal.lean:33:2: warning: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSharpCouplingOriginal.lean:59:67: warning: Variable name `hθ` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'LeeYangSharpCouplingOriginal.source_part_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSharpCouplingOriginal.source_coupling_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]

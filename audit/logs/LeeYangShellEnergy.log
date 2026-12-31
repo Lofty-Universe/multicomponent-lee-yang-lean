@@ -1,0 +1,5 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellEnergy.lean:81:30: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'LeeYangShellEnergy.source_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellEnergy.source_energy' depends on axioms: [propext, Classical.choice, Quot.sound]

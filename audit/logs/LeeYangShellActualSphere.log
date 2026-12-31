@@ -1,0 +1,3 @@
+'LeeYangShellActualSphere.source_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellActualSphere.source_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellActualSphere.source_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]

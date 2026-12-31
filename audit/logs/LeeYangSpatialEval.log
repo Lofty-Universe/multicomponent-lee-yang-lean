@@ -1,0 +1,4 @@
+'LeeYangSpatialEval.source_line_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSpatialEval.source_Ft' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSpatialEval.source_Ftt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSpatialEval.source_Fs' depends on axioms: [propext, Classical.choice, Quot.sound]

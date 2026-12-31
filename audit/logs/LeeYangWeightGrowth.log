@@ -1,0 +1,2 @@
+'LeeYangWeightGrowth.source_axis_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangWeightGrowth.source_growth' depends on axioms: [propext, Classical.choice, Quot.sound]

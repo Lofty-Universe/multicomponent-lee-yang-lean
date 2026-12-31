@@ -1,0 +1,3 @@
+'LeeYangConvolutionSigns.source_average_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangConvolutionSigns.source_sum_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangConvolutionSigns.source_max' depends on axioms: [propext, Classical.choice, Quot.sound]

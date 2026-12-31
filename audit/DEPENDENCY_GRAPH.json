@@ -1,0 +1,1411 @@
+{
+  "AuditLeeYangSharpCRepaired": [
+    "AuditLeeYangNewVersion",
+    "LeeYangSharpCFixed"
+  ],
+  "AuditLeeYangNewVersion": [
+    "AuditLeeYangOriginal",
+    "LeeYangMainNew",
+    "LeeYangMainMoment",
+    "LeeYangMainStrict",
+    "LeeYangGeneralBridge",
+    "LeeYangBridgeMainJoin",
+    "LeeYangSphereNew",
+    "LeeYangRadialNew",
+    "LeeYangSharpABNew",
+    "LeeYangSharpCRefuted",
+    "LeeYangEndpointZero",
+    "LeeYangSharpMomentEndpoint",
+    "LeeYangSharpGaussianBelow",
+    "LeeYangSharpOneSite"
+  ],
+  "AuditLeeYangOriginal": [
+    "LeeYangChangeDirection",
+    "LeeYangHeatOriginal",
+    "LeeYangAverageSource",
+    "LeeYangSphereUnconditional",
+    "LeeYangRadialUnconditional",
+    "LeeYangSharpCouplingOriginal",
+    "LeeYangSharpFieldOriginal",
+    "LeeYangShellOriginal",
+    "LeeYangShiftOriginal",
+    "LeeYangWeightInterval",
+    "LeeYangHadamardFinal",
+    "LeeYangSphereBesselActual"
+  ],
+  "LeeYangChangeDirection": [
+    "LeeYangDirectionNormalized",
+    "LeeYangHeatAlgebra"
+  ],
+  "LeeYangDirectionNormalized": [
+    "LeeYangDirectionLimit",
+    "LeeYangRootsSign",
+    "LeeYangDirectionCross"
+  ],
+  "LeeYangDirectionLimit": [
+    "LeeYangTopLine",
+    "LeeYangRootCoeff",
+    "LeeYangRootRescale",
+    "LeeYangScaleLimit",
+    "LeeYangScaledEq",
+    "Mathlib.Topology.Algebra.Order.Field"
+  ],
+  "LeeYangTopLine": [
+    "LeeYangLineDeriv",
+    "Mathlib.Algebra.Polynomial.Degree.Lemmas",
+    "Mathlib.Algebra.Polynomial.BigOperators",
+    "Mathlib.RingTheory.MvPolynomial.Homogeneous"
+  ],
+  "LeeYangLineDeriv": [
+    "Mathlib.Data.Real.Basic",
+    "Mathlib.Algebra.MvPolynomial.PDeriv",
+    "Mathlib.Algebra.Polynomial.Derivative",
+    "Mathlib.Tactic.Ring"
+  ],
+  "LeeYangRootCoeff": [
+    "LeeYangRootLimit",
+    "Mathlib.Analysis.Polynomial.CauchyBound",
+    "Mathlib.Analysis.Normed.Group.Continuity"
+  ],
+  "LeeYangRootLimit": [
+    "LeeYangRootFactor",
+    "Mathlib.Topology.Order.Compact",
+    "Mathlib.Topology.Order.OrderClosed",
+    "Mathlib.Topology.Instances.Real.Lemmas",
+    "Mathlib.Topology.Algebra.Monoid"
+  ],
+  "LeeYangRootFactor": [
+    "Mathlib.Algebra.Polynomial.Splits",
+    "Mathlib.Data.Real.Basic",
+    "Mathlib.Data.Multiset.Sort",
+    "Mathlib.Data.List.Sort",
+    "Mathlib.Algebra.BigOperators.Fin"
+  ],
+  "LeeYangRootRescale": [
+    "LeeYangRootFactor",
+    "LeeYangSpatialEval",
+    "Mathlib.Data.Fin.Rev"
+  ],
+  "LeeYangSpatialEval": [
+    "LeeYangHeatEval"
+  ],
+  "LeeYangHeatEval": [
+    "LeeYangHeatFlow",
+    "Mathlib.Analysis.Calculus.Deriv.Polynomial"
+  ],
+  "LeeYangHeatFlow": [
+    "LeeYangDegree",
+    "Mathlib.Algebra.Polynomial.Derivative",
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Tactic.Positivity"
+  ],
+  "LeeYangDegree": [
+    "LeeYangHeatAlgebra",
+    "Mathlib.Algebra.MvPolynomial.CommRing"
+  ],
+  "LeeYangHeatAlgebra": [
+    "LeeYangLineDeriv",
+    "Mathlib.Tactic.Ring"
+  ],
+  "LeeYangScaleLimit": [
+    "LeeYangScaleZero",
+    "LeeYangLineContinuity"
+  ],
+  "LeeYangScaleZero": [
+    "LeeYangTopLine",
+    "Mathlib.Topology.Algebra.Ring.Real",
+    "Mathlib.Topology.Algebra.Monoid"
+  ],
+  "LeeYangLineContinuity": [
+    "LeeYangLineDeriv",
+    "Mathlib.Topology.Algebra.Ring.Real",
+    "Mathlib.Topology.Algebra.Monoid"
+  ],
+  "LeeYangScaledEq": [
+    "LeeYangTopLine",
+    "LeeYangScaleZero",
+    "LeeYangHomScale",
+    "Mathlib.Topology.Algebra.Ring.Real",
+    "Mathlib.Topology.Algebra.Monoid"
+  ],
+  "LeeYangHomScale": [
+    "LeeYangTopLine",
+    "Mathlib.Topology.Algebra.Ring.Real",
+    "Mathlib.Topology.Algebra.Monoid"
+  ],
+  "LeeYangRootsSign": [
+    "Mathlib.Data.Real.Basic",
+    "Mathlib.Algebra.Polynomial.Derivative",
+    "Mathlib.Algebra.Polynomial.Splits",
+    "Mathlib.Tactic.Ring"
+  ],
+  "LeeYangDirectionCross": [
+    "Mathlib.Topology.Order.IntermediateValue",
+    "Mathlib.Algebra.Polynomial.Roots",
+    "Mathlib.Topology.Instances.Real.Lemmas"
+  ],
+  "LeeYangHeatOriginal": [
+    "LeeYangHeatInduction",
+    "LeeYangCriticalPositive",
+    "LeeYangCriticalZero"
+  ],
+  "LeeYangHeatInduction": [
+    "LeeYangCriticalFinish",
+    "LeeYangCriticalInitial",
+    "LeeYangChangeDirection",
+    "LeeYangHeatFlow",
+    "LeeYangRolleSplit",
+    "LeeYangGaussianWeight"
+  ],
+  "LeeYangCriticalFinish": [
+    "LeeYangCriticalFamily",
+    "LeeYangCriticalCross"
+  ],
+  "LeeYangCriticalFamily": [
+    "LeeYangCriticalPoly",
+    "LeeYangRootFamily",
+    "LeeYangCriticalScaleSign",
+    "LeeYangRolleLimit",
+    "LeeYangInterlaceSign"
+  ],
+  "LeeYangCriticalPoly": [
+    "LeeYangHeatSmooth",
+    "LeeYangLineContinuity",
+    "LeeYangHeatTop",
+    "LeeYangHeatTruncation",
+    "LeeYangDirectionLimit"
+  ],
+  "LeeYangHeatSmooth": [
+    "LeeYangTimeCurve",
+    "Mathlib.Analysis.Calculus.ContDiff.Operations",
+    "Mathlib.Analysis.Calculus.Deriv.Prod",
+    "Mathlib.Analysis.Calculus.Deriv.Comp"
+  ],
+  "LeeYangTimeCurve": [
+    "LeeYangCurve"
+  ],
+  "LeeYangCurve": [
+    "LeeYangSpatialEval"
+  ],
+  "LeeYangHeatTop": [
+    "LeeYangHeatEval",
+    "LeeYangTopLine"
+  ],
+  "LeeYangHeatTruncation": [
+    "LeeYangHeatTop"
+  ],
+  "LeeYangRootFamily": [
+    "LeeYangRootCoeff",
+    "LeeYangImplicitRoot"
+  ],
+  "LeeYangImplicitRoot": [
+    "Mathlib.Analysis.Calculus.ImplicitContDiff"
+  ],
+  "LeeYangCriticalScaleSign": [
+    "LeeYangCriticalSign",
+    "LeeYangRootFactor",
+    "Mathlib.Order.Interval.Finset.Fin"
+  ],
+  "LeeYangCriticalSign": [
+    "LeeYangRootsSign",
+    "Mathlib.Algebra.Polynomial.Roots",
+    "Mathlib.Tactic"
+  ],
+  "LeeYangRolleLimit": [
+    "LeeYangRolleStrict",
+    "LeeYangLineContinuity",
+    "LeeYangRootCoeff"
+  ],
+  "LeeYangRolleStrict": [
+    "LeeYangRootFactor",
+    "Mathlib.Analysis.Calculus.LocalExtr.Rolle",
+    "Mathlib.Analysis.Calculus.Deriv.Polynomial",
+    "Mathlib.Topology.Algebra.Polynomial"
+  ],
+  "LeeYangInterlaceSign": [
+    "LeeYangRootFactor",
+    "Mathlib.Algebra.BigOperators.Ring.Finset",
+    "Mathlib.Tactic"
+  ],
+  "LeeYangCriticalCross": [
+    "LeeYangEndSigns",
+    "LeeYangRolleStrict"
+  ],
+  "LeeYangEndSigns": [
+    "LeeYangRolleStrict",
+    "Mathlib.Topology.Order.IntermediateValue",
+    "Mathlib.Analysis.SpecificLimits.Basic"
+  ],
+  "LeeYangCriticalInitial": [
+    "LeeYangCriticalFamily",
+    "LeeYangRolleLimit",
+    "LeeYangInterlaceSign"
+  ],
+  "LeeYangRolleSplit": [
+    "Mathlib.Analysis.Calculus.LocalExtr.Polynomial",
+    "Mathlib.Algebra.Polynomial.Splits"
+  ],
+  "LeeYangGaussianWeight": [
+    "LeeYangEdge"
+  ],
+  "LeeYangEdge": [
+    "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.Ring"
+  ],
+  "LeeYangCriticalPositive": [
+    "LeeYangRhoRegular",
+    "LeeYangActualSlope",
+    "LeeYangCriticalContinuity",
+    "LeeYangCriticalGrowth",
+    "LeeYangCriticalPDE",
+    "LeeYangShiftContinuity"
+  ],
+  "LeeYangRhoRegular": [
+    "LeeYangGradient",
+    "LeeYangRootGrowth",
+    "LeeYangHeatInterpolation"
+  ],
+  "LeeYangGradient": [
+    "LeeYangCriticalModel",
+    "LeeYangCriticalCoordinate",
+    "Mathlib.Analysis.Calculus.ContDiff.Defs",
+    "Mathlib.Analysis.Calculus.Deriv.Prod",
+    "Mathlib.Analysis.Calculus.Deriv.Comp"
+  ],
+  "LeeYangCriticalModel": [
+    "LeeYangTimeCurve",
+    "LeeYangCriticalSecond",
+    "LeeYangHeatPositive"
+  ],
+  "LeeYangCriticalSecond": [
+    "LeeYangCurve",
+    "LeeYangGaussianWeight"
+  ],
+  "LeeYangHeatPositive": [
+    "LeeYangHeatInterpolation",
+    "Mathlib.MeasureTheory.Integral.DominatedConvergence"
+  ],
+  "LeeYangHeatInterpolation": [
+    "LeeYangGaussianPiIBP",
+    "Mathlib.Analysis.Calculus.ParametricIntegral",
+    "Mathlib.Analysis.Calculus.Deriv.MeanValue"
+  ],
+  "LeeYangGaussianPiIBP": [
+    "LeeYangGaussianIBP",
+    "Mathlib.MeasureTheory.Integral.Pi"
+  ],
+  "LeeYangGaussianIBP": [
+    "LeeYangGaussianMGF",
+    "Mathlib.MeasureTheory.Integral.IntegralEqImproper"
+  ],
+  "LeeYangGaussianMGF": [
+    "LeeYangGaussianWeight",
+    "Mathlib.Probability.Distributions.Gaussian.Real",
+    "Mathlib.Probability.Moments.Basic",
+    "Mathlib.Probability.Independence.Basic"
+  ],
+  "LeeYangCriticalCoordinate": [
+    "LeeYangCriticalModel"
+  ],
+  "LeeYangRootGrowth": [
+    "LeeYangSlope",
+    "Mathlib.Analysis.Calculus.Deriv.MeanValue",
+    "Mathlib.Algebra.Order.BigOperators.Ring.Finset",
+    "Mathlib.Topology.Order.Compact"
+  ],
+  "LeeYangSlope": [
+    "LeeYangGaussianWeight",
+    "Mathlib.Tactic"
+  ],
+  "LeeYangActualSlope": [
+    "LeeYangGradient",
+    "LeeYangSlope",
+    "Mathlib.Algebra.Polynomial.FieldDivision"
+  ],
+  "LeeYangCriticalContinuity": [
+    "LeeYangCriticalModel",
+    "LeeYangOperator",
+    "Mathlib.Topology.Algebra.MvPolynomial"
+  ],
+  "LeeYangOperator": [
+    "LeeYangHeatEval"
+  ],
+  "LeeYangCriticalGrowth": [
+    "LeeYangHeatGrowth",
+    "LeeYangGrowthAlgebra"
+  ],
+  "LeeYangHeatGrowth": [
+    "LeeYangPolyGrowth",
+    "LeeYangPowerMajorant",
+    "LeeYangRootGrowth",
+    "LeeYangOperator",
+    "LeeYangCriticalModel"
+  ],
+  "LeeYangPolyGrowth": [
+    "LeeYangHeatAlgebra",
+    "Mathlib.Tactic"
+  ],
+  "LeeYangPowerMajorant": [
+    "LeeYangGaussianGrowth",
+    "Mathlib.Tactic"
+  ],
+  "LeeYangGaussianGrowth": [
+    "LeeYangGaussianMGF",
+    "Mathlib.MeasureTheory.Integral.Prod"
+  ],
+  "LeeYangGrowthAlgebra": [
+    "LeeYangPowerMajorant",
+    "Mathlib.Tactic"
+  ],
+  "LeeYangCriticalPDE": [
+    "LeeYangCriticalCoordinate",
+    "LeeYangSlope"
+  ],
+  "LeeYangShiftContinuity": [
+    "LeeYangHeatInterpolation"
+  ],
+  "LeeYangCriticalZero": [
+    "LeeYangRhoRegular",
+    "LeeYangCriticalContinuity",
+    "LeeYangCriticalPDE"
+  ],
+  "LeeYangAverageSource": [
+    "LeeYangAverageOriginal",
+    "LeeYangSpinNoZero"
+  ],
+  "LeeYangAverageOriginal": [
+    "LeeYangAveragePoly",
+    "LeeYangFrechetLimit",
+    "LeeYangAverageLimit"
+  ],
+  "LeeYangAveragePoly": [
+    "LeeYangActualOperator",
+    "LeeYangApproxSpin",
+    "LeeYangAverageDCT"
+  ],
+  "LeeYangActualOperator": [
+    "LeeYangGaussianExpAny",
+    "LeeYangEdgeOperator",
+    "LeeYangSpinPoly"
+  ],
+  "LeeYangGaussianExpAny": [
+    "LeeYangExpSum",
+    "LeeYangGaussianExpSeq"
+  ],
+  "LeeYangExpSum": [
+    "LeeYangExpAdd",
+    "LeeYangGaussianExpSeq"
+  ],
+  "LeeYangExpAdd": [
+    "LeeYangExpAlgebra"
+  ],
+  "LeeYangExpAlgebra": [
+    "LeeYangOperator"
+  ],
+  "LeeYangGaussianExpSeq": [
+    "LeeYangGaussianMulti",
+    "LeeYangGaussianExpSingle"
+  ],
+  "LeeYangGaussianMulti": [
+    "LeeYangComplexLine",
+    "LeeYangGaussianMGF",
+    "Mathlib.MeasureTheory.Integral.Pi"
+  ],
+  "LeeYangComplexLine": [
+    "LeeYangGaussianPolynomial",
+    "LeeYangHeatAlgebra",
+    "LeeYangTopLine"
+  ],
+  "LeeYangGaussianPolynomial": [
+    "LeeYangGaussianMoments",
+    "Mathlib.Algebra.Polynomial.Eval.Degree",
+    "Mathlib.Tactic"
+  ],
+  "LeeYangGaussianMoments": [
+    "LeeYangGaussianMGF",
+    "Mathlib.Probability.Moments.MGFAnalytic",
+    "Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas",
+    "Mathlib.Tactic"
+  ],
+  "LeeYangGaussianExpSingle": [
+    "LeeYangComplexLine",
+    "LeeYangExpAlgebra"
+  ],
+  "LeeYangEdgeOperator": [
+    "LeeYangEdgeDirection",
+    "LeeYangExpAlgebra"
+  ],
+  "LeeYangEdgeDirection": [
+    "LeeYangGaussianSource",
+    "LeeYangOperator"
+  ],
+  "LeeYangGaussianSource": [
+    "LeeYangGaussianMGF"
+  ],
+  "LeeYangSpinPoly": [
+    "LeeYangEdgeDirection",
+    "LeeYangComplexLine"
+  ],
+  "LeeYangApproxSpin": [
+    "LeeYangAverageEntire",
+    "LeeYangSpinPoly"
+  ],
+  "LeeYangAverageEntire": [
+    "LeeYangEntireApproxJoin",
+    "LeeYangSignMajorant",
+    "LeeYangUniformDCT",
+    "LeeYangPositiveIntegral"
+  ],
+  "LeeYangEntireApproxJoin": [
+    "LeeYangEntireApprox",
+    "LeeYangEntireUniform",
+    "LeeYangExpUniform",
+    "Mathlib.Topology.MetricSpace.Algebra",
+    "Mathlib.Analysis.Complex.LocallyUniformLimit"
+  ],
+  "LeeYangEntireApprox": [
+    "Mathlib.Analysis.Normed.Module.MultipliableUniformlyOn",
+    "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds"
+  ],
+  "LeeYangEntireUniform": [
+    "Mathlib.Analysis.Normed.Module.MultipliableUniformlyOn",
+    "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds"
+  ],
+  "LeeYangExpUniform": [
+    "Mathlib.Analysis.Normed.Module.MultipliableUniformlyOn",
+    "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds"
+  ],
+  "LeeYangSignMajorant": [
+    "Mathlib.Analysis.Complex.Basic",
+    "LeeYangGaussianSource"
+  ],
+  "LeeYangUniformDCT": [
+    "Mathlib.MeasureTheory.Integral.DominatedConvergence",
+    "Mathlib.Analysis.Complex.Basic"
+  ],
+  "LeeYangPositiveIntegral": [
+    "Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap",
+    "Mathlib.Analysis.Complex.Basic"
+  ],
+  "LeeYangAverageDCT": [
+    "LeeYangAverageEntire"
+  ],
+  "LeeYangFrechetLimit": [
+    "Mathlib.Analysis.Complex.Schwarz",
+    "Mathlib.Analysis.Calculus.UniformLimitsDeriv"
+  ],
+  "LeeYangAverageLimit": [
+    "LeeYangHurwitz"
+  ],
+  "LeeYangHurwitz": [
+    "Mathlib.Analysis.Complex.AbsMax",
+    "Mathlib.Analysis.Complex.LocallyUniformLimit",
+    "Mathlib.Analysis.Analytic.IsolatedZeros"
+  ],
+  "LeeYangSpinNoZero": [
+    "LeeYangActualOperator",
+    "LeeYangEdgePreserve",
+    "LeeYangSpinTop",
+    "LeeYangSpinDomain"
+  ],
+  "LeeYangEdgePreserve": [
+    "LeeYangEdgeBall",
+    "LeeYangPerturb",
+    "LeeYangBoundaryPreserve",
+    "LeeYangHeatOriginal",
+    "LeeYangOperator"
+  ],
+  "LeeYangEdgeBall": [
+    "LeeYangSpinConeGeometry",
+    "LeeYangEdgeOperator",
+    "LeeYangGaussianWeight"
+  ],
+  "LeeYangSpinConeGeometry": [
+    "LeeYangSpinCone",
+    "LeeYangChangeDirection",
+    "Mathlib.Analysis.Normed.Lp.PiLp"
+  ],
+  "LeeYangSpinCone": [
+    "LeeYangEdgeDirection",
+    "Mathlib.Analysis.SpecialFunctions.Pow.Real"
+  ],
+  "LeeYangPerturb": [
+    "LeeYangHeatAlgebra",
+    "LeeYangGaussianWeight",
+    "LeeYangHeatTop",
+    "LeeYangChangeDirection",
+    "Mathlib.Analysis.Convex.Topology"
+  ],
+  "LeeYangBoundaryPreserve": [
+    "LeeYangPerturb",
+    "LeeYangHeatTruncation",
+    "LeeYangRootCoeff"
+  ],
+  "LeeYangSpinTop": [
+    "LeeYangSpinAllLines"
+  ],
+  "LeeYangSpinAllLines": [
+    "LeeYangSpinLines"
+  ],
+  "LeeYangSpinLines": [
+    "LeeYangSpinPoly",
+    "LeeYangSpinCone",
+    "LeeYangQuadraticSplit",
+    "LeeYangTopLine"
+  ],
+  "LeeYangQuadraticSplit": [
+    "LeeYangTopLine",
+    "Mathlib.Algebra.Polynomial.Splits",
+    "Mathlib.Analysis.SpecialFunctions.Sqrt"
+  ],
+  "LeeYangSpinDomain": [
+    "LeeYangSpinPoly",
+    "LeeYangSpinCone"
+  ],
+  "LeeYangSphereUnconditional": [
+    "LeeYangSphereBesselActual"
+  ],
+  "LeeYangSphereBesselActual": [
+    "LeeYangSphereGenericPositive",
+    "LeeYangHadamardFinal",
+    "LeeYangSphereSource"
+  ],
+  "LeeYangSphereGenericPositive": [
+    "LeeYangSphereGenericODE",
+    "LeeYangSphereGenericEnergy"
+  ],
+  "LeeYangSphereGenericODE": [
+    "LeeYangSphereMomentRecurrence",
+    "LeeYangEntirePowerDerivative",
+    "LeeYangBoundedPMGF"
+  ],
+  "LeeYangSphereMomentRecurrence": [
+    "LeeYangSphereGenericMoments"
+  ],
+  "LeeYangSphereGenericMoments": [
+    "LeeYangSphereSource",
+    "Mathlib.Algebra.Polynomial.Roots",
+    "Mathlib.Data.Nat.Choose.Cast"
+  ],
+  "LeeYangSphereSource": [
+    "LeeYangRadialTransform",
+    "LeeYangIdentityPositive",
+    "LeeYangPartitionClass",
+    "LeeYangRadialEnergy"
+  ],
+  "LeeYangRadialTransform": [
+    "LeeYangAxisSeries",
+    "LeeYangRadialDirection",
+    "LeeYangWeightLine",
+    "LeeYangIdentityReal",
+    "LeeYangSignMajorant"
+  ],
+  "LeeYangAxisSeries": [
+    "LeeYangEvenSeries"
+  ],
+  "LeeYangEvenSeries": [
+    "LeeYangWeightGrowth",
+    "Mathlib.Analysis.Complex.LocallyUniformLimit",
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.Series",
+    "Mathlib.MeasureTheory.Integral.DominatedConvergence"
+  ],
+  "LeeYangWeightGrowth": [
+    "LeeYangGaussianWeight",
+    "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+    "Mathlib.Analysis.Complex.Exponential"
+  ],
+  "LeeYangRadialDirection": [
+    "LeeYangWeightTransform",
+    "Mathlib.Analysis.InnerProductSpace.Projection.Reflection"
+  ],
+  "LeeYangWeightTransform": [
+    "LeeYangWeightGrowth",
+    "LeeYangBridge"
+  ],
+  "LeeYangBridge": [
+    "LeeYangGaussianSource",
+    "Mathlib.MeasureTheory.Integral.Pi",
+    "Mathlib.MeasureTheory.Integral.Prod",
+    "Mathlib.Analysis.Complex.Exponential"
+  ],
+  "LeeYangWeightLine": [
+    "LeeYangWeightTransform",
+    "Mathlib.Analysis.Calculus.ParametricIntegral"
+  ],
+  "LeeYangIdentityReal": [
+    "Mathlib.Analysis.Complex.LocallyUniformLimit",
+    "Mathlib.Analysis.Analytic.IsolatedZeros"
+  ],
+  "LeeYangIdentityPositive": [
+    "Mathlib.Analysis.Complex.LocallyUniformLimit",
+    "Mathlib.Analysis.Analytic.IsolatedZeros"
+  ],
+  "LeeYangPartitionClass": [
+    "LeeYangAverageSource",
+    "LeeYangBridgeIntegral"
+  ],
+  "LeeYangBridgeIntegral": [
+    "LeeYangBridge",
+    "LeeYangAverageEntire"
+  ],
+  "LeeYangRadialEnergy": [
+    "LeeYangGaussianWeight",
+    "Mathlib.Analysis.InnerProductSpace.PiL2"
+  ],
+  "LeeYangEntirePowerDerivative": [
+    "Mathlib.Analysis.Calculus.SmoothSeries",
+    "LeeYangBoundedPSeries"
+  ],
+  "LeeYangBoundedPSeries": [
+    "LeeYangShellFreeFunction",
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.Series",
+    "Mathlib.MeasureTheory.Integral.DominatedConvergence",
+    "Mathlib.Analysis.Analytic.OfScalars"
+  ],
+  "LeeYangShellFreeFunction": [
+    "LeeYangShellFreeMeasure",
+    "Mathlib.Analysis.Complex.Polynomial.Basic"
+  ],
+  "LeeYangShellFreeMeasure": [
+    "LeeYangShellWeightedIntegral",
+    "LeeYangShellComplexF"
+  ],
+  "LeeYangShellWeightedIntegral": [
+    "LeeYangShellWeightedKernel"
+  ],
+  "LeeYangShellWeightedKernel": [
+    "LeeYangShellRadial"
+  ],
+  "LeeYangShellRadial": [
+    "LeeYangSphereRotation",
+    "LeeYangShellAmbientProbability"
+  ],
+  "LeeYangSphereRotation": [
+    "LeeYangSphereAmbient",
+    "Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace"
+  ],
+  "LeeYangSphereAmbient": [
+    "LeeYangShellActualSphere"
+  ],
+  "LeeYangShellActualSphere": [
+    "LeeYangSphereScaleLaw",
+    "LeeYangShellInteractingProjection"
+  ],
+  "LeeYangSphereScaleLaw": [
+    "LeeYangSphereProjectionLaw",
+    "Mathlib.MeasureTheory.Measure.Haar.NormedSpace"
+  ],
+  "LeeYangSphereProjectionLaw": [
+    "LeeYangSpherePolarMoments",
+    "LeeYangIntervalRealExt",
+    "LeeYangShellProjectionMeasure"
+  ],
+  "LeeYangSpherePolarMoments": [
+    "LeeYangSphereBallSlice",
+    "Mathlib.MeasureTheory.Constructions.HaarToSphere"
+  ],
+  "LeeYangSphereBallSlice": [
+    "LeeYangSphereSliceMoments",
+    "Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace",
+    "Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar",
+    "Mathlib.MeasureTheory.Integral.Prod"
+  ],
+  "LeeYangSphereSliceMoments": [
+    "Mathlib.Analysis.SpecialFunctions.Integrals.Basic",
+    "Mathlib.MeasureTheory.Integral.Bochner.Set",
+    "Mathlib.Tactic"
+  ],
+  "LeeYangIntervalRealExt": [
+    "LeeYangIntervalMomentExt"
+  ],
+  "LeeYangIntervalMomentExt": [
+    "Mathlib.Topology.ContinuousMap.Weierstrass",
+    "Mathlib.MeasureTheory.Measure.HasOuterApproxClosed",
+    "Mathlib.MeasureTheory.Function.LocallyIntegrable"
+  ],
+  "LeeYangShellProjectionMeasure": [
+    "LeeYangShellTiltBridge",
+    "Mathlib.MeasureTheory.Measure.GiryMonad",
+    "Mathlib.MeasureTheory.Measure.Prod"
+  ],
+  "LeeYangShellTiltBridge": [
+    "LeeYangShellMomentsBase",
+    "Mathlib.MeasureTheory.Measure.Haar.NormedSpace"
+  ],
+  "LeeYangShellMomentsBase": [
+    "LeeYangShellDensity",
+    "Mathlib.MeasureTheory.Integral.Prod",
+    "Mathlib.MeasureTheory.Integral.Bochner.Set",
+    "Mathlib.Analysis.SpecialFunctions.Integrals.Basic"
+  ],
+  "LeeYangShellDensity": [
+    "LeeYangShellLog",
+    "Mathlib.Analysis.SpecialFunctions.Pow.Real"
+  ],
+  "LeeYangShellLog": [
+    "Mathlib.Analysis.SpecialFunctions.Log.Deriv",
+    "Mathlib.Analysis.Calculus.Deriv.MeanValue",
+    "Mathlib.Tactic"
+  ],
+  "LeeYangShellInteractingProjection": [
+    "LeeYangShellProjectionMeasure",
+    "LeeYangShellMomentLaw"
+  ],
+  "LeeYangShellMomentLaw": [
+    "LeeYangShellMomentFinal",
+    "Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap"
+  ],
+  "LeeYangShellMomentFinal": [
+    "LeeYangShellMomentsLower",
+    "LeeYangShellMomentUpper",
+    "LeeYangShellAlgebra"
+  ],
+  "LeeYangShellMomentsLower": [
+    "LeeYangShellMomentsBase",
+    "Mathlib.Analysis.Complex.ExponentialBounds"
+  ],
+  "LeeYangShellMomentUpper": [
+    "LeeYangShellMomentsBase",
+    "Mathlib.MeasureTheory.Integral.IntegralEqImproper",
+    "Mathlib.MeasureTheory.Measure.Lebesgue.Integral",
+    "Mathlib.Analysis.SpecialFunctions.ImproperIntegrals"
+  ],
+  "LeeYangShellAlgebra": [
+    "LeeYangGaussianWeight",
+    "Mathlib.Tactic"
+  ],
+  "LeeYangShellAmbientProbability": [
+    "LeeYangShellAmbientTilt"
+  ],
+  "LeeYangShellAmbientTilt": [
+    "LeeYangShellAmbientMixture"
+  ],
+  "LeeYangShellAmbientMixture": [
+    "LeeYangSphereAmbient"
+  ],
+  "LeeYangShellComplexF": [
+    "LeeYangShellProduct"
+  ],
+  "LeeYangShellProduct": [
+    "LeeYangShellRoots",
+    "LeeYangShellMass",
+    "Mathlib.Analysis.Normed.Ring.Lemmas"
+  ],
+  "LeeYangShellRoots": [
+    "Mathlib.Analysis.Complex.Exponential",
+    "Mathlib.Tactic"
+  ],
+  "LeeYangShellMass": [
+    "LeeYangShellRatio"
+  ],
+  "LeeYangShellRatio": [
+    "LeeYangShellSign"
+  ],
+  "LeeYangShellSign": [
+    "LeeYangShellModel",
+    "LeeYangShellOscillatory"
+  ],
+  "LeeYangShellModel": [
+    "LeeYangShellEnergy",
+    "LeeYangShellWeightsExact"
+  ],
+  "LeeYangShellEnergy": [
+    "Mathlib.Analysis.Calculus.LocalExtr.Basic",
+    "Mathlib.Analysis.Calculus.Deriv.Pow",
+    "Mathlib.Analysis.Calculus.Deriv.MeanValue",
+    "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus",
+    "Mathlib.Tactic"
+  ],
+  "LeeYangShellWeightsExact": [
+    "LeeYangShellNumeric",
+    "Mathlib.Analysis.Calculus.Deriv.MeanValue",
+    "Mathlib.Analysis.Calculus.Deriv.Pow",
+    "Mathlib.Analysis.SpecialFunctions.Log.Deriv",
+    "Mathlib.Analysis.SpecialFunctions.ExpDeriv"
+  ],
+  "LeeYangShellNumeric": [
+    "Mathlib.Analysis.Complex.ExponentialBounds",
+    "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+    "Mathlib.Analysis.SpecialFunctions.Exp",
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+    "Mathlib.Analysis.SpecialFunctions.Exponential",
+    "Mathlib.Tactic"
+  ],
+  "LeeYangShellOscillatory": [
+    "LeeYangShellEnergy",
+    "LeeYangShellSplit",
+    "LeeYangShellAway",
+    "LeeYangShellNear",
+    "LeeYangShellScale",
+    "LeeYangShellWeightBound"
+  ],
+  "LeeYangShellSplit": [
+    "Mathlib.Topology.Order.IntermediateValue",
+    "Mathlib.Tactic"
+  ],
+  "LeeYangShellAway": [
+    "LeeYangShellWeighted",
+    "Mathlib.Analysis.Calculus.Deriv.Inv"
+  ],
+  "LeeYangShellWeighted": [
+    "Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts",
+    "Mathlib.Tactic"
+  ],
+  "LeeYangShellNear": [
+    "LeeYangShellEnergy",
+    "Mathlib.Analysis.SpecialFunctions.Pow.Real"
+  ],
+  "LeeYangShellScale": [
+    "LeeYangShellNumeric",
+    "Mathlib.Analysis.SpecialFunctions.Pow.Real"
+  ],
+  "LeeYangShellWeightBound": [
+    "LeeYangShellWeightsExact"
+  ],
+  "LeeYangBoundedPMGF": [
+    "LeeYangBoundedPGrowth"
+  ],
+  "LeeYangBoundedPGrowth": [
+    "LeeYangBoundedPSeries"
+  ],
+  "LeeYangSphereGenericEnergy": [
+    "LeeYangSphereEnergy"
+  ],
+  "LeeYangSphereEnergy": [
+    "LeeYangSphereComplexActual"
+  ],
+  "LeeYangSphereComplexActual": [
+    "LeeYangSphereComplexIBP",
+    "LeeYangShellActualAnalytic"
+  ],
+  "LeeYangSphereComplexIBP": [
+    "LeeYangSphereComplexODE"
+  ],
+  "LeeYangSphereComplexODE": [
+    "LeeYangBoundedPGrowth",
+    "Mathlib.Analysis.Calculus.ParametricIntervalIntegral",
+    "Mathlib.Analysis.Complex.RealDeriv"
+  ],
+  "LeeYangShellActualAnalytic": [
+    "LeeYangBoundedPMGF",
+    "LeeYangShellActualY"
+  ],
+  "LeeYangShellActualY": [
+    "LeeYangShellRadial"
+  ],
+  "LeeYangHadamardFinal": [
+    "LeeYangHadamardRootProductCore",
+    "LeeYangHadamardGeneralCore",
+    "LeeYangHadamardCloseCore",
+    "LeeYangHadamardProductOrder"
+  ],
+  "LeeYangHadamardRootProductCore": [
+    "LeeYangHadamardRoots",
+    "LeeYangHadamardProduct"
+  ],
+  "LeeYangHadamardRoots": [
+    "LeeYangHadamardSummable",
+    "Mathlib.Logic.Denumerable"
+  ],
+  "LeeYangHadamardSummable": [
+    "LeeYangHadamardCount",
+    "Mathlib.Analysis.SpecialFunctions.Log.Base",
+    "Mathlib.Topology.Algebra.InfiniteSum.Real"
+  ],
+  "LeeYangHadamardCount": [
+    "Mathlib.Analysis.Complex.JensenFormula",
+    "Mathlib.Analysis.Complex.CauchyIntegral"
+  ],
+  "LeeYangHadamardProduct": [
+    "Mathlib.Analysis.Normed.Module.MultipliableUniformlyOn",
+    "Mathlib.Analysis.Complex.LocallyUniformLimit",
+    "Mathlib.Analysis.SpecialFunctions.Log.Summable"
+  ],
+  "LeeYangHadamardGeneralCore": [
+    "LeeYangHadamardRoots",
+    "LeeYangHadamardProduct",
+    "LeeYangHadamardGrowth",
+    "LeeYangHadamardExponential",
+    "LeeYangHadamardQuotient"
+  ],
+  "LeeYangHadamardGrowth": [
+    "LeeYangHadamardCircle",
+    "Mathlib.Analysis.Complex.AbsMax"
+  ],
+  "LeeYangHadamardCircle": [
+    "LeeYangHadamardFactorLower",
+    "LeeYangHadamardRadius",
+    "Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics"
+  ],
+  "LeeYangHadamardFactorLower": [
+    "LeeYangHadamardProduct",
+    "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds"
+  ],
+  "LeeYangHadamardRadius": [
+    "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+    "Mathlib.Data.Fintype.Card"
+  ],
+  "LeeYangHadamardExponential": [
+    "LeeYangHadamardLog",
+    "Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics"
+  ],
+  "LeeYangHadamardLog": [
+    "Mathlib.Analysis.Complex.BranchLogRoot",
+    "Mathlib.Analysis.Complex.BorelCaratheodory",
+    "Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv",
+    "Mathlib.Analysis.Complex.Liouville",
+    "Mathlib.Analysis.Convex.Contractible"
+  ],
+  "LeeYangHadamardQuotient": [
+    "Mathlib.Analysis.Meromorphic.NormalForm",
+    "Mathlib.Analysis.Complex.CauchyIntegral"
+  ],
+  "LeeYangHadamardCloseCore": [
+    "LeeYangHadamardCorrect",
+    "LeeYangHadamardReal",
+    "LeeYangShellGeneralHadamard",
+    "LeeYangHadamardSequence",
+    "LeeYangHadamardSummable"
+  ],
+  "LeeYangHadamardCorrect": [
+    "LeeYangHadamardGap"
+  ],
+  "LeeYangHadamardGap": [
+    "LeeYangHadamardFinite",
+    "LeeYangHadamardConversion"
+  ],
+  "LeeYangHadamardFinite": [
+    "LeeYangHadamardSlope",
+    "Mathlib.Analysis.Complex.LocallyUniformLimit"
+  ],
+  "LeeYangHadamardSlope": [
+    "Mathlib.Topology.Algebra.InfiniteSum.Real",
+    "Mathlib.Tactic"
+  ],
+  "LeeYangHadamardConversion": [
+    "LeeYangHadamardSlope",
+    "LeeYangEntireApprox",
+    "Mathlib.Analysis.SpecialFunctions.Exp"
+  ],
+  "LeeYangHadamardReal": [
+    "LeeYangHadamardProduct",
+    "LeeYangHadamardRoots",
+    "LeeYangHadamardGap",
+    "Mathlib.Analysis.Complex.Trigonometric"
+  ],
+  "LeeYangShellGeneralHadamard": [
+    "LeeYangShellActualFreeInfinite",
+    "LeeYangShellActualFreeZeros"
+  ],
+  "LeeYangShellActualFreeInfinite": [
+    "LeeYangSphereSortedBessel",
+    "LeeYangSphereWActualODE",
+    "LeeYangShellFreeFinal",
+    "LeeYangShellFreeGrowth"
+  ],
+  "LeeYangSphereSortedBessel": [
+    "LeeYangSphereProductDistinct",
+    "LeeYangIncreasingRoots",
+    "LeeYangSphereReindex"
+  ],
+  "LeeYangSphereProductDistinct": [
+    "LeeYangSphereProductRoots",
+    "LeeYangEntireUniform",
+    "Mathlib.Analysis.Complex.LocallyUniformLimit"
+  ],
+  "LeeYangSphereProductRoots": [
+    "LeeYangSphereSharedProduct"
+  ],
+  "LeeYangSphereSharedProduct": [
+    "LeeYangPAxis",
+    "LeeYangSpherePositiveSimple",
+    "LeeYangHadamardGap",
+    "LeeYangEntireApproxJoin"
+  ],
+  "LeeYangPAxis": [
+    "LeeYangBoundedPSeries",
+    "Mathlib.Analysis.Calculus.Deriv.Slope",
+    "Mathlib.Analysis.Complex.RealDeriv"
+  ],
+  "LeeYangSpherePositiveSimple": [
+    "LeeYangSphereEnergy",
+    "LeeYangSphereRealEnergy"
+  ],
+  "LeeYangSphereRealEnergy": [
+    "LeeYangSphereCosODE",
+    "LeeYangSphereCosActual"
+  ],
+  "LeeYangSphereCosODE": [
+    "LeeYangSphereSliceMoments",
+    "Mathlib.Analysis.Calculus.ParametricIntervalIntegral"
+  ],
+  "LeeYangSphereCosActual": [
+    "LeeYangShellFreeFunction",
+    "LeeYangSphereCosODE"
+  ],
+  "LeeYangIncreasingRoots": [
+    "Mathlib.Data.Set.Finite.Basic",
+    "Mathlib.Tactic"
+  ],
+  "LeeYangSphereReindex": [
+    "LeeYangSphereProductRoots",
+    "LeeYangShellProduct"
+  ],
+  "LeeYangSphereWActualODE": [
+    "LeeYangSphereWODE",
+    "LeeYangSphereCosThird"
+  ],
+  "LeeYangSphereWODE": [
+    "LeeYangSphereCosActual"
+  ],
+  "LeeYangSphereCosThird": [
+    "LeeYangSphereCosODE",
+    "Mathlib.Analysis.Calculus.ParametricIntervalIntegral"
+  ],
+  "LeeYangShellFreeFinal": [
+    "LeeYangShellSimple",
+    "LeeYangShellInterlace",
+    "LeeYangShellGenus",
+    "LeeYangShellConjugate",
+    "LeeYangShellContinuous",
+    "LeeYangShellSelectZeros"
+  ],
+  "LeeYangShellSimple": [
+    "LeeYangShellRatio"
+  ],
+  "LeeYangShellInterlace": [
+    "LeeYangShellAlternating",
+    "Mathlib.Analysis.Calculus.LocalExtr.Rolle"
+  ],
+  "LeeYangShellAlternating": [
+    "LeeYangShellProduct"
+  ],
+  "LeeYangShellGenus": [
+    "LeeYangShellProduct"
+  ],
+  "LeeYangShellConjugate": [
+    "LeeYangShellComplexF"
+  ],
+  "LeeYangShellContinuous": [
+    "LeeYangShellComplexF"
+  ],
+  "LeeYangShellSelectZeros": [
+    "LeeYangShellGenus"
+  ],
+  "LeeYangShellFreeGrowth": [
+    "LeeYangShellActualAnalytic"
+  ],
+  "LeeYangShellActualFreeZeros": [
+    "LeeYangSphereSortedBessel",
+    "LeeYangSphereWActualODE",
+    "LeeYangShellFreeFinal",
+    "LeeYangShellFreeGrowth"
+  ],
+  "LeeYangHadamardSequence": [
+    "LeeYangHadamardRoots",
+    "LeeYangHadamardProduct",
+    "Mathlib.Logic.Denumerable"
+  ],
+  "LeeYangHadamardProductOrder": [
+    "LeeYangHadamardProduct",
+    "Mathlib.Analysis.Analytic.Order"
+  ],
+  "LeeYangRadialUnconditional": [
+    "LeeYangRadialMax",
+    "LeeYangHadamardFinal"
+  ],
+  "LeeYangRadialMax": [
+    "LeeYangRadialTests"
+  ],
+  "LeeYangRadialTests": [
+    "LeeYangRadialFinite",
+    "LeeYangWeights"
+  ],
+  "LeeYangRadialFinite": [
+    "LeeYangRadialLY",
+    "LeeYangNormalize"
+  ],
+  "LeeYangRadialLY": [
+    "LeeYangRadialSource",
+    "LeeYangWeightClass",
+    "LeeYangConvolutionFactor"
+  ],
+  "LeeYangRadialSource": [
+    "LeeYangRadialOriginal",
+    "LeeYangAverageSource"
+  ],
+  "LeeYangRadialOriginal": [
+    "LeeYangRadialPartition",
+    "LeeYangBridgeIntegral",
+    "LeeYangAverageEntire"
+  ],
+  "LeeYangRadialPartition": [
+    "LeeYangRadialEnergy",
+    "LeeYangConvolutionLaw",
+    "LeeYangBridge"
+  ],
+  "LeeYangConvolutionLaw": [
+    "LeeYangConvolutionMoment",
+    "Mathlib.MeasureTheory.Integral.Pi"
+  ],
+  "LeeYangConvolutionMoment": [
+    "LeeYangConvolutionSigns",
+    "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+    "Mathlib.MeasureTheory.Constructions.Pi",
+    "Mathlib.Topology.Order.Lattice"
+  ],
+  "LeeYangConvolutionSigns": [
+    "LeeYangConvolutionAlgebra",
+    "LeeYangSignAverage"
+  ],
+  "LeeYangConvolutionAlgebra": [
+    "LeeYangGaussianWeight"
+  ],
+  "LeeYangSignAverage": [
+    "LeeYangGaussianWeight"
+  ],
+  "LeeYangWeightClass": [
+    "LeeYangHadamardGap",
+    "LeeYangHadamardInput",
+    "LeeYangEvenPositive",
+    "LeeYangRadialTransform"
+  ],
+  "LeeYangHadamardInput": [
+    "LeeYangAxisSeries",
+    "LeeYangWeightClosed",
+    "Mathlib.Analysis.SpecialFunctions.Pow.Complex"
+  ],
+  "LeeYangWeightClosed": [
+    "LeeYangWeightGrowth",
+    "Mathlib.Analysis.Calculus.ParametricIntegral",
+    "LeeYangUniformDCT",
+    "LeeYangHurwitz"
+  ],
+  "LeeYangEvenPositive": [
+    "LeeYangHadamardInput"
+  ],
+  "LeeYangConvolutionFactor": [
+    "LeeYangConvolutionLaw"
+  ],
+  "LeeYangNormalize": [
+    "LeeYangConvolutionLaw",
+    "LeeYangWeightGrowth",
+    "LeeYangRadialDirection"
+  ],
+  "LeeYangWeights": [
+    "LeeYangWeightClass",
+    "LeeYangWeightDown",
+    "LeeYangWeightClosed"
+  ],
+  "LeeYangWeightDown": [
+    "LeeYangUnweightBridge",
+    "LeeYangAverageSource",
+    "LeeYangAxisSeries",
+    "LeeYangRadialDirection"
+  ],
+  "LeeYangUnweightBridge": [
+    "LeeYangWeightTransform",
+    "LeeYangBridge"
+  ],
+  "LeeYangSharpCouplingOriginal": [
+    "LeeYangSharpCoupling",
+    "Mathlib.Analysis.Real.Pi.Bounds"
+  ],
+  "LeeYangSharpCoupling": [
+    "LeeYangSharpPole",
+    "LeeYangSharpConcentration",
+    "LeeYangSharpField",
+    "LeeYangPositiveIntegral"
+  ],
+  "LeeYangSharpPole": [
+    "LeeYangSphereUniform"
+  ],
+  "LeeYangSphereUniform": [
+    "LeeYangSphereRotation",
+    "LeeYangSphereSource"
+  ],
+  "LeeYangSharpConcentration": [
+    "Mathlib.MeasureTheory.Measure.Prod",
+    "Mathlib.MeasureTheory.Integral.Bochner.Set",
+    "Mathlib.Topology.Order.Compact",
+    "Mathlib.Analysis.SpecialFunctions.Exp"
+  ],
+  "LeeYangSharpField": [
+    "LeeYangSphereUniform",
+    "LeeYangSphereFirstZero"
+  ],
+  "LeeYangSphereFirstZero": [
+    "LeeYangSphereBesselActual"
+  ],
+  "LeeYangSharpFieldOriginal": [
+    "LeeYangSharpField"
+  ],
+  "LeeYangShellOriginal": [
+    "LeeYangShellRescaleIntegral",
+    "LeeYangRadialUnconditional",
+    "LeeYangShellFreeSymmetric",
+    "LeeYangPOrderOneCumulant"
+  ],
+  "LeeYangShellRescaleIntegral": [
+    "LeeYangShellRescale"
+  ],
+  "LeeYangShellRescale": [
+    "LeeYangShellBase",
+    "LeeYangShellAlgebra"
+  ],
+  "LeeYangShellBase": [
+    "LeeYangShellCoordinates",
+    "LeeYangShellActualAnalytic",
+    "LeeYangShellActualY"
+  ],
+  "LeeYangShellCoordinates": [
+    "LeeYangShellRadial",
+    "LeeYangRadialDirection"
+  ],
+  "LeeYangShellFreeSymmetric": [
+    "LeeYangShellActualAnalytic",
+    "LeeYangShellGeneralHadamard"
+  ],
+  "LeeYangPOrderOneCumulant": [
+    "LeeYangPAxis",
+    "LeeYangPConvexNonneg",
+    "LeeYangHadamardGap",
+    "LeeYangShellActualAnalytic"
+  ],
+  "LeeYangPConvexNonneg": [
+    "LeeYangPSecondOrder"
+  ],
+  "LeeYangPSecondOrder": [
+    "LeeYangBoundedPSeries",
+    "Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap"
+  ],
+  "LeeYangShiftOriginal": [
+    "LeeYangRadialUnconditional",
+    "LeeYangPartitionClass"
+  ],
+  "LeeYangWeightInterval": [
+    "LeeYangRadialUnconditional",
+    "LeeYangWeightClosed",
+    "Mathlib.Topology.Sequences",
+    "Mathlib.Topology.Order.Monotone"
+  ],
+  "LeeYangMainNew": [
+    "LeeYangWeightClass",
+    "LeeYangHadamardFinal",
+    "LeeYangPartitionClass"
+  ],
+  "LeeYangMainMoment": [
+    "LeeYangRadialPartition",
+    "Mathlib.MeasureTheory.Integral.Pi"
+  ],
+  "LeeYangMainStrict": [
+    "LeeYangMainMoment",
+    "LeeYangMainNew",
+    "LeeYangGeneralBridge"
+  ],
+  "LeeYangGeneralBridge": [
+    "LeeYangBridgeIntegral"
+  ],
+  "LeeYangBridgeMainJoin": [
+    "LeeYangGeneralBridge",
+    "LeeYangMainNew"
+  ],
+  "LeeYangSphereNew": [
+    "LeeYangSphereUnconditional",
+    "LeeYangMainStrict"
+  ],
+  "LeeYangRadialNew": [
+    "LeeYangMainNew",
+    "LeeYangRadialUnconditional"
+  ],
+  "LeeYangSharpABNew": [
+    "LeeYangSphereNew",
+    "LeeYangSharpCouplingOriginal",
+    "LeeYangSharpFieldOriginal"
+  ],
+  "LeeYangSharpCRefuted": [
+    "LeeYangEndpointRefutation"
+  ],
+  "LeeYangEndpointRefutation": [
+    "LeeYangEndpointTilt",
+    "LeeYangEndpointMoment",
+    "LeeYangMainStrict"
+  ],
+  "LeeYangEndpointTilt": [
+    "LeeYangRadialDirection",
+    "LeeYangShellAmbientTilt",
+    "Mathlib.MeasureTheory.Function.L1Space.Integrable"
+  ],
+  "LeeYangEndpointMoment": [
+    "LeeYangEndpointClassBound",
+    "LeeYangEndpointGaussian",
+    "LeeYangRadialUnconditional",
+    "LeeYangEntireApproxJoin",
+    "LeeYangRadialEnergy"
+  ],
+  "LeeYangEndpointClassBound": [
+    "LeeYangEntireApprox"
+  ],
+  "LeeYangEndpointGaussian": [
+    "LeeYangGaussianMGF",
+    "LeeYangWeightTransform",
+    "Mathlib.MeasureTheory.Integral.Pi"
+  ],
+  "LeeYangEndpointZero": [
+    "LeeYangMainMoment",
+    "LeeYangMainNew"
+  ],
+  "LeeYangSharpMomentEndpoint": [
+    "LeeYangWeightGrowth",
+    "Mathlib.MeasureTheory.Measure.Lebesgue.Basic",
+    "Mathlib.MeasureTheory.Function.L1Space.Integrable"
+  ],
+  "LeeYangSharpGaussianBelow": [
+    "LeeYangSharpMomentEndpoint",
+    "LeeYangRadialDirection",
+    "Mathlib.Analysis.SpecialFunctions.Gaussian.FourierTransform",
+    "Mathlib.MeasureTheory.Integral.Pi"
+  ],
+  "LeeYangSharpOneSite": [
+    "LeeYangSharpGaussianBelow",
+    "LeeYangRadialEnergy",
+    "LeeYangMainNew"
+  ],
+  "LeeYangSharpCFixed": [
+    "LeeYangSharpCone",
+    "LeeYangSharpCRefuted"
+  ],
+  "LeeYangSharpCone": [
+    "LeeYangSharpDensityPi",
+    "LeeYangSharpRayleigh",
+    "Mathlib.Analysis.Normed.Module.Ball.Pointwise"
+  ],
+  "LeeYangSharpDensityPi": [
+    "LeeYangSharpGaussianBelow",
+    "LeeYangRadialEnergy"
+  ],
+  "LeeYangSharpRayleigh": [
+    "LeeYangRadialEnergy",
+    "Mathlib.Analysis.Matrix.Hermitian",
+    "Mathlib.Analysis.InnerProductSpace.Rayleigh"
+  ],
+  "LeeYangHadamardCounterexampleStable": [
+    "LeeYangHadamardFinite"
+  ],
+  "LeeYangShellThreshold": [
+    "LeeYangShellOriginal",
+    "LeeYangShiftOriginal",
+    "LeeYangWeightInterval"
+  ],
+  "LeeYangSourceRealAxis": [
+    "LeeYangEvenPositive",
+    "LeeYangPAxis",
+    "LeeYangShellActualY",
+    "LeeYangSphereSharedProduct"
+  ],
+  "LeeYangSphereLeastZero": [
+    "LeeYangSphereFirstZero",
+    "Mathlib.Topology.Order.Monotone"
+  ]
+}

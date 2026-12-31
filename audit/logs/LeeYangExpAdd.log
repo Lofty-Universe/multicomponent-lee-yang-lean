@@ -1,0 +1,9 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangExpAdd.lean:24:96: warning: This simp argument is unused:
+  smul_smul
+
+Hint: Omit it from the simp argument list.
+  simp only [̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵u̵m̵_̵a̵p̵p̵l̵y̵,̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵m̵a̵p̵_̵s̵u̵m̵,̵m̵a̵p̵_̵s̵m̵u̵l̵,̵M̵o̵d̵u̵l̵e̵.̵E̵n̵d̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵F̵,̵s̵m̵u̵l̵_̵s̵m̵u̵l̵]̵[̲L̲i̲n̲e̲a̲r̲M̲a̲p̲.̲s̲u̲m̲_̲a̲p̲p̲l̲y̲,̲ ̲L̲i̲n̲e̲a̲r̲M̲a̲p̲.̲s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲m̲a̲p̲_̲s̲u̲m̲,̲ ̲m̲a̲p̲_̲s̲m̲u̲l̲,̲ ̲M̲o̲d̲u̲l̲e̲.̲E̲n̲d̲.̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲F̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'LeeYangExpAdd.source_add' depends on axioms: [propext, Classical.choice, Quot.sound]

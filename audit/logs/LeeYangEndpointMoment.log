@@ -1,0 +1,13 @@
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangEndpointMoment.lean:109:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'LeeYangEndpointMoment.source_alpha_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangEndpointMoment.source_moment_from_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangEndpointMoment.source_improve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangEndpointMoment.source_Z0_finite' depends on axioms: [propext, Classical.choice, Quot.sound]

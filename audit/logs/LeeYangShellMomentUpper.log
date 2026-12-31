@@ -1,0 +1,17 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellMomentUpper.lean:18:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellMomentUpper.lean:51:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellMomentUpper.lean:62:14: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellMomentUpper.lean:67:57: warning: This simp argument is unused:
+  neg_sq
+
+Hint: Omit it from the simp argument list.
+  simp [̵f̵,̵d̵e̵n̵s̵i̵t̵y̵,̵g̵,̵n̵e̵g̵_̵s̵q̵]̵[̲f̲,̲ ̲d̲e̲n̲s̲i̲t̲y̲,̲ ̲g̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'LeeYangShellMomentUpper.source_M2' depends on axioms: [propext, Classical.choice, Quot.sound]

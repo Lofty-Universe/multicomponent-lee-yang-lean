@@ -1,0 +1,35 @@
+import LeeYangChangeDirection
+import LeeYangHeatOriginal
+import LeeYangAverageSource
+import LeeYangSphereUnconditional
+import LeeYangRadialUnconditional
+import LeeYangSharpCouplingOriginal
+import LeeYangSharpFieldOriginal
+import LeeYangShellOriginal
+import LeeYangShiftOriginal
+import LeeYangWeightInterval
+import LeeYangHadamardFinal
+import LeeYangSphereBesselActual
+
+#print axioms LeeYangChangeDirection.source_change
+#print axioms LeeYangHeatOriginal.source_heat
+#print axioms LeeYangAverageSource.source_avg
+#print axioms LeeYangSphereUnconditional.source_sphere
+#print axioms LeeYangRadialUnconditional.source_class
+#print axioms LeeYangRadialUnconditional.source_weights
+#print axioms LeeYangRadialUnconditional.source_fixed_test
+#print axioms LeeYangRadialUnconditional.source_all_test
+#print axioms LeeYangRadialUnconditional.source_common_test
+#print axioms LeeYangRadialUnconditional.source_max_test
+#print axioms LeeYangSharpCouplingOriginal.source_coupling_sharp
+#print axioms LeeYangSharpFieldOriginal.source_field_sharp_partition
+#print axioms LeeYangShellOriginal.source_shell_exact
+#print axioms LeeYangShiftOriginal.source_shift
+#print axioms LeeYangWeightInterval.source_closed
+#print axioms LeeYangWeightInterval.source_down
+#print axioms LeeYangWeightInterval.source_interval
+#print axioms LeeYangHadamardFinal.source_general
+#print axioms LeeYangHadamardFinal.source_order_one
+#print axioms LeeYangHadamardFinal.source_order_half
+#print axioms LeeYangSphereBesselActual.source_product
+#print axioms LeeYangSphereBesselActual.source_Bessel

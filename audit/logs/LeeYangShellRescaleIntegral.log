@@ -1,0 +1,3 @@
+'LeeYangShellRescaleIntegral.source_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellRescaleIntegral.source_transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellRescaleIntegral.source_part' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellLog.lean:14:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellLog.lean:31:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'LeeYangShellLog.source_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellLog.source_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

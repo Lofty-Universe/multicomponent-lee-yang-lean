@@ -1,0 +1,4 @@
+'LeeYangSphereMomentRecurrence.source_L' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSphereMomentRecurrence.source_R' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSphereMomentRecurrence.source_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSphereMomentRecurrence.source_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,15 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangGaussianMulti.lean:10:0: warning: automatically included section variable(s) unused in theorem `LeeYangGaussianMulti.source_integrable`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangGaussianMulti.lean:27:0: warning: automatically included section variable(s) unused in theorem `LeeYangGaussianMulti.source_eval_shift`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'LeeYangGaussianMulti.source_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangGaussianMulti.source_eval_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangGaussianMulti.source_shift_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]

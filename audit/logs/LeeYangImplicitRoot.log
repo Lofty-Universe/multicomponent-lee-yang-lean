@@ -1,0 +1,13 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangImplicitRoot.lean:16:7: warning: `ext` did not consume the patterns `x`
+
+Note: This linter can be disabled with `set_option linter.unusedRCasesPattern false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangImplicitRoot.lean:17:76: warning: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangImplicitRoot.lean:20:7: warning: `ext` did not consume the patterns `x`
+
+Note: This linter can be disabled with `set_option linter.unusedRCasesPattern false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangImplicitRoot.lean:21:76: warning: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+'LeeYangImplicitRoot.source_root_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]

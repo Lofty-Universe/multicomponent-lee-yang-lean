@@ -1,0 +1,8 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangHadamardSequence.lean:62:60: warning: 'rfl' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangHadamardSequence.lean:62:60: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'LeeYangHadamardSequence.source_encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangHadamardSequence.source_infinite_seq' depends on axioms: [propext, Classical.choice, Quot.sound]

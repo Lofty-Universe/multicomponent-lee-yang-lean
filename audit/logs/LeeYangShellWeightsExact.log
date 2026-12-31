@@ -1,0 +1,73 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellWeightsExact.lean:17:105: warning: This simp argument is unused:
+  r
+
+Hint: Omit it from the simp argument list.
+  simp [r̵,̵Pi.sub_apply,
+  ̲ ̲ ̲ ̲ ̲div_eq_mul_inv]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellWeightsExact.lean:17:107: warning: This simp argument is unused:
+  Pi.sub_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵r̵,̵P̵i̵.̵s̵u̵b̵_̵a̵p̵p̵l̵y̵,̵d̵i̵v̵_̵e̵q̵_̵m̵u̵l̵_̵i̵n̵v̵]̵[̲r̲,̲
+  ̲ ̲ ̲ ̲ ̲d̲i̲v̲_̲e̲q̲_̲m̲u̲l̲_̲i̲n̲v̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellWeightsExact.lean:23:75: warning: This simp argument is unused:
+  pow_one
+
+Hint: Omit it from the simp argument list.
+  simp only [DD, N̵a̵t̵.̵c̵a̵s̵t̵_̵o̵f̵N̵a̵t̵,̵p̵o̵w̵_̵o̵n̵e̵,̵P̵i̵.̵p̵o̵w̵_̵a̵p̵p̵l̵y̵,̵P̵i̵.̵i̵n̵v̵_̵a̵p̵p̵l̵y̵]̵N̲a̲t̲.̲c̲a̲s̲t̲_̲o̲f̲N̲a̲t̲,̲ ̲P̲i̲.̲p̲o̲w̲_̲a̲p̲p̲l̲y̲,̲
+  ̲ ̲ ̲ ̲ ̲P̲i̲.̲i̲n̲v̲_̲a̲p̲p̲l̲y̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellWeightsExact.lean:23:96: warning: This simp argument is unused:
+  Pi.inv_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [DD, N̵a̵t̵.̵c̵a̵s̵t̵_̵o̵f̵N̵a̵t̵,̵p̵o̵w̵_̵o̵n̵e̵,̵P̵i̵.̵p̵o̵w̵_̵a̵p̵p̵l̵y̵,̵P̵i̵.̵i̵n̵v̵_̵a̵p̵p̵l̵y̵]̵N̲a̲t̲.̲c̲a̲s̲t̲_̲o̲f̲N̲a̲t̲,̲ ̲p̲o̲w̲_̲o̲n̲e̲,̲ ̲P̲i̲.̲p̲o̲w̲_̲a̲p̲p̲l̲y̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellWeightsExact.lean:23:37: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellWeightsExact.lean:23:27: warning: 'funext v' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellWeightsExact.lean:23:37: warning: 'rfl' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellWeightsExact.lean:31:41: warning: Variable name `hu0` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellWeightsExact.lean:64:77: warning: This simp argument is unused:
+  pow_one
+
+Hint: Omit it from the simp argument list.
+  simp only [̵l̵o̵g̵f̵'̵,̵N̵a̵t̵.̵c̵a̵s̵t̵_̵o̵f̵N̵a̵t̵,̵p̵o̵w̵_̵o̵n̵e̵,̵P̵i̵.̵p̵o̵w̵_̵a̵p̵p̵l̵y̵]̵[̲l̲o̲g̲f̲'̲,̲ ̲N̲a̲t̲.̲c̲a̲s̲t̲_̲o̲f̲N̲a̲t̲,̲ ̲P̲i̲.̲p̲o̲w̲_̲a̲p̲p̲l̲y̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellWeightsExact.lean:64:85: warning: This simp argument is unused:
+  Pi.pow_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [̵l̵o̵g̵f̵'̵,̵N̵a̵t̵.̵c̵a̵s̵t̵_̵o̵f̵N̵a̵t̵,̵p̵o̵w̵_̵o̵n̵e̵,̵P̵i̵.̵p̵o̵w̵_̵a̵p̵p̵l̵y̵]̵[̲l̲o̲g̲f̲'̲,̲ ̲N̲a̲t̲.̲c̲a̲s̲t̲_̲o̲f̲N̲a̲t̲,̲ ̲p̲o̲w̲_̲o̲n̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellWeightsExact.lean:64:37: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellWeightsExact.lean:64:27: warning: 'funext v' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellWeightsExact.lean:64:37: warning: 'rfl' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'LeeYangShellWeightsExact.source_dDeriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellWeightsExact.source_DD_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellWeightsExact.source_DD_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellWeightsExact.source_d_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellWeightsExact.source_logfDeriv' depends on axioms: [propext, Classical.choice, Quot.sound]

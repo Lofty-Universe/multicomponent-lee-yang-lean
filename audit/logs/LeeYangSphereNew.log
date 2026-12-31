@@ -1,0 +1,10 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSphereNew.lean:48:0: warning: automatically included section variable(s) unused in theorem `LeeYangSphereNew.source_sphere_new`:
+  [Nonempty V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'LeeYangSphereNew.source_factor_nezero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSphereNew.source_class_axis_nezero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSphereNew.source_sphere_LY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSphereNew.source_sphere_new' depends on axioms: [propext, Classical.choice, Quot.sound]

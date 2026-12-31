@@ -1,0 +1,16 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangMainMoment.lean:12:0: warning: automatically included section variable(s) unused in theorem `LeeYangMainMoment.source_linear`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangMainMoment.lean:32:0: warning: automatically included section variable(s) unused in theorem `LeeYangMainMoment.source_product_moment`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'LeeYangMainMoment.source_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangMainMoment.source_product_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangMainMoment.source_partition_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangMainMoment.source_moment_conditions' depends on axioms: [propext, Classical.choice, Quot.sound]

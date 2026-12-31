@@ -1,0 +1,9 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangAxisSeries.lean:11:23: warning: This simp argument is unused:
+  neg_sq
+
+Hint: Omit it from the simp argument list.
+  simp [̵P̵i̵.̵n̵e̵g̵_̵a̵p̵p̵l̵y̵,̵n̵e̵g̵_̵s̵q̵,̵m̵u̵l̵_̵n̵e̵g̵,̵n̵e̵g̵_̵m̵u̵l̵]̵[̲P̲i̲.̲n̲e̲g̲_̲a̲p̲p̲l̲y̲,̲ ̲m̲u̲l̲_̲n̲e̲g̲,̲ ̲n̲e̲g̲_̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'LeeYangAxisSeries.source_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangAxisSeries.source_axis_series' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'LeeYangRadialPartition.source_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangRadialPartition.source_young' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangRadialPartition.source_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangRadialPartition.source_partition_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]

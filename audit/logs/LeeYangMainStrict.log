@@ -1,0 +1,2 @@
+'LeeYangMainStrict.source_strict_conditions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangMainStrict.source_strict_main' depends on axioms: [propext, Classical.choice, Quot.sound]

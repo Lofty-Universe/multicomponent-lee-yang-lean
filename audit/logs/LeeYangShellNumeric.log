@@ -1,0 +1,2 @@
+'LeeYangShellNumeric.source_near_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellNumeric.source_end' depends on axioms: [propext, Classical.choice, Quot.sound]

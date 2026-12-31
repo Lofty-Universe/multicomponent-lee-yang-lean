@@ -1,0 +1,11 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellMomentsBase.lean:17:40: warning: Variable name `hm` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellMomentsBase.lean:55:42: warning: Variable name `hm` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'LeeYangShellMomentsBase.source_int' depends on axioms: [propext, Classical.choice, Quot.sound]

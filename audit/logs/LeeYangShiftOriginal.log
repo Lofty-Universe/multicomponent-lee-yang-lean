@@ -1,0 +1,31 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShiftOriginal.lean:27:72: warning: Variable name `hR` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShiftOriginal.lean:44:13: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only ̵[̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShiftOriginal.lean:67:70: warning: Variable name `hR` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShiftOriginal.lean:67:78: warning: Variable name `ha` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShiftOriginal.lean:67:90: warning: Variable name `hS` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'LeeYangShiftOriginal.source_U' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShiftOriginal.source_Phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShiftOriginal.source_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShiftOriginal.source_shift' depends on axioms: [propext, Classical.choice, Quot.sound]

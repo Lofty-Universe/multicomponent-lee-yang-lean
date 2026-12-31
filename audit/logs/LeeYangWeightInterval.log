@@ -1,0 +1,3 @@
+'LeeYangWeightInterval.source_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangWeightInterval.source_down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangWeightInterval.source_interval' depends on axioms: [propext, Classical.choice, Quot.sound]

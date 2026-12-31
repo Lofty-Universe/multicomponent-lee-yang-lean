@@ -1,0 +1,1 @@
+'LeeYangScaledEq.source_scaled_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

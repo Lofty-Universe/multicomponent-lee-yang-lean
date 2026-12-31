@@ -1,0 +1,1 @@
+'LeeYangWeightClass.source_class' depends on axioms: [propext, Classical.choice, Quot.sound]

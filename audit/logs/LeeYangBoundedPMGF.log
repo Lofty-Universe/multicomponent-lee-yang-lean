@@ -1,0 +1,6 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangBoundedPMGF.lean:14:65: warning: Variable name `hR` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'LeeYangBoundedPMGF.source_mgf' depends on axioms: [propext, Classical.choice, Quot.sound]

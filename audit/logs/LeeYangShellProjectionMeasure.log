@@ -1,0 +1,12 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellProjectionMeasure.lean:16:30: warning: Variable name `hC` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellProjectionMeasure.lean:28:25: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellProjectionMeasure.lean:28:25: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'LeeYangShellProjectionMeasure.source_projection' depends on axioms: [propext, Classical.choice, Quot.sound]

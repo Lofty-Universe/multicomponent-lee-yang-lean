@@ -1,0 +1,7 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangBoundedPGrowth.lean:28:65: warning: Variable name `hR` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'LeeYangBoundedPGrowth.source_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangBoundedPGrowth.source_P_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

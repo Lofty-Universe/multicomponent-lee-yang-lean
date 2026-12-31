@@ -1,0 +1,29 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangHeatFlow.lean:15:6: warning: `Polynomial.finset_sum_coeff` has been deprecated: Use `Polynomial.finsetSum_coeff` instead
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangHeatFlow.lean:12:0: warning: automatically included section variable(s) unused in theorem `LeeYangHeatFlow.source_coeff`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangHeatFlow.lean:19:42: warning: This simp argument is unused:
+  Ne.symm hne
+
+Hint: Omit it from the simp argument list.
+  simp [Polynomial.coeff_monomial,h̵n̵e̵,̵N̵e̵.̵s̵y̵m̵m̵ hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangHeatFlow.lean:25:40: warning: This simp argument is unused:
+  Ne.symm hne
+
+Hint: Omit it from the simp argument list.
+  simp [Polynomial.coeff_monomial,h̵n̵e̵,̵N̵e̵.̵s̵y̵m̵m̵ hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangHeatFlow.lean:30:0: warning: automatically included section variable(s) unused in theorem `LeeYangHeatFlow.source_L0`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'LeeYangHeatFlow.source_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangHeatFlow.source_heat_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]

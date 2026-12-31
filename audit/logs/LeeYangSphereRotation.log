@@ -1,0 +1,8 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSphereRotation.lean:53:18: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp [̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵,̵a̵n̵g̵M̵a̵p̵,̵m̵a̵p̵_̵s̵m̵u̵l̵]̵[̲a̲n̲g̲M̲a̲p̲,̲ ̲m̲a̲p̲_̲s̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'LeeYangSphereRotation.source_raw_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]

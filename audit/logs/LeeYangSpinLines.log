@@ -1,0 +1,22 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSpinLines.lean:18:197: warning: `Polynomial.eval_finset_sum` has been deprecated: Use `Polynomial.eval_finsetSum` instead
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSpinLines.lean:27:0: warning: automatically included section variable(s) unused in theorem `LeeYangSpinLines.source_Aneg`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSpinLines.lean:42:18: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [̵s̵i̵g̵n̵,̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵,̵i̵f̵_̵t̵r̵u̵e̵,̵n̵e̵g̵_̵o̵n̵e̵_̵m̵u̵l̵]̵[̲s̲i̲g̲n̲,̲ ̲i̲f̲_̲t̲r̲u̲e̲,̲ ̲n̲e̲g̲_̲o̲n̲e̲_̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSpinLines.lean:51:179: warning: `Polynomial.eval_finset_sum` has been deprecated: Use `Polynomial.eval_finsetSum` instead
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangSpinLines.lean:48:66: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'LeeYangSpinLines.source_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSpinLines.source_Aneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangSpinLines.source_factor' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,18 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangWeightClosed.lean:60:88: warning: This simp argument is unused:
+  neg_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [axis, ̲zero_mul, ̲zero_sub, ̲Complex.norm_exp, ̲Complex.neg_re, ̲Complex.ofReal_re,̵n̵e̵g̵_̵m̵u̵l̵] at hI
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangWeightClosed.lean:68:95: warning: This simp argument is unused:
+  neg_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [zero_mul, ̲zero_sub, ̲← ̲Complex.ofReal_neg, ̲← ̲Complex.ofReal_exp,
+  ̲ ̲ ̲ ̲ ̲integral_complex_ofReal,̵n̵e̵g̵_̵m̵u̵l̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'LeeYangWeightClosed.source_entire' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangWeightClosed.source_positive_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangWeightClosed.source_closed' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,21 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangCriticalSign.lean:10:13: warning: `Polynomial.eval_finset_sum` has been deprecated: Use `Polynomial.eval_finsetSum` instead
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangCriticalSign.lean:10:40: warning: This simp argument is unused:
+  Polynomial.eval_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [Polynomial.eval_finset_sum, ̲Polynomial.e̵v̵a̵l̵_̵m̵u̵l̵,̵P̵o̵l̵y̵n̵o̵m̵i̵a̵l̵.̵derivative_sub, ̲Polynomial.derivative_X,
+  ̲ ̲ ̲ ̲ ̲Polynomial.derivative_C, ̲sub_zero, ̲Polynomial.eval_one, ̲Polynomial.eval_prod,
+  ̲ ̲ ̲ ̲ ̲Polynomial.eval_sub, ̲Polynomial.eval_X, ̲Polynomial.eval_C, ̲mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangCriticalSign.lean:10:143: warning: This simp argument is unused:
+  Polynomial.eval_one
+
+Hint: Omit it from the simp argument list.
+  simp only [Polynomial.eval_finset_sum, ̲Polynomial.eval_mul, ̲Polynomial.derivative_sub,
+  ̲ ̲ ̲ ̲ ̲Polynomial.derivative_X, ̲Polynomial.derivative_C, ̲sub_zero, ̲Polynomial.eval_o̵n̵e̵,̵P̵o̵l̵y̵n̵o̵m̵i̵a̵l̵.̵e̵v̵a̵l̵_̵prod,
+  ̲ ̲ ̲ ̲ ̲Polynomial.eval_sub, ̲Polynomial.eval_X, ̲Polynomial.eval_C, ̲mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'LeeYangCriticalSign.source_deriv_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangCriticalSign.source_root_sign' depends on axioms: [propext, Classical.choice, Quot.sound]

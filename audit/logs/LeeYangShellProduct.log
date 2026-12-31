@@ -1,0 +1,9 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangShellProduct.lean:30:35: warning: Variable name `hξ` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'LeeYangShellProduct.source_left_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellProduct.source_left_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellProduct.source_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellProduct.source_real_neg' depends on axioms: [propext, Classical.choice, Quot.sound]

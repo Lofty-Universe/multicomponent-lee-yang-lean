@@ -1,0 +1,23 @@
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangHadamardFactorLower.lean:44:17: warning: This simp argument is unused:
+  hg
+
+Hint: Omit it from the simp argument list.
+  simp [factor,̵h̵g̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangHadamardFactorLower.lean:46:17: warning: This simp argument is unused:
+  hg
+
+Hint: Omit it from the simp argument list.
+  simp [factor,h̵g̵,̵ ̲norm_mul, ̲Complex.norm_exp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/a62871d195db/lee_recovery/src/LeeYangHadamardFactorLower.lean:46:20: warning: This simp argument is unused:
+  norm_mul
+
+Hint: Omit it from the simp argument list.
+  simp [̵f̵a̵c̵t̵o̵r̵,̵h̵g̵,̵n̵o̵r̵m̵_̵m̵u̵l̵,̵C̵o̵m̵p̵l̵e̵x̵.̵n̵o̵r̵m̵_̵e̵x̵p̵]̵[̲f̲a̲c̲t̲o̲r̲,̲ ̲h̲g̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲n̲o̲r̲m̲_̲e̲x̲p̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'LeeYangHadamardFactorLower.source_small_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangHadamardFactorLower.source_large_log' depends on axioms: [propext, Classical.choice, Quot.sound]

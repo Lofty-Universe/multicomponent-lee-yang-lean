@@ -1,0 +1,4 @@
+'LeeYangEdgeOperator.source_edge_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangEdgeOperator.source_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangEdgeOperator.source_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangEdgeOperator.source_comm' depends on axioms: [propext, Classical.choice, Quot.sound]

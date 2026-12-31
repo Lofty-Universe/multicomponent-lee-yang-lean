@@ -1,0 +1,2 @@
+'LeeYangShellSelectZeros.source_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeeYangShellSelectZeros.source_select' depends on axioms: [propext, Classical.choice, Quot.sound]
